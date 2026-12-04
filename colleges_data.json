@@ -436,6 +436,12 @@
     ],
     "broklyn": [
         {
+            "title": "Brooklyn College Secures Nine New Grants Through CUNY\u2019s AI Innovation Initiative",
+            "read_more_link": "https://www.brooklyn.edu/bc-news/brooklyn-college-secures-nine-new-grants-through-cunys-ai-innovation-initiative/",
+            "image_reference": "../wp-content/themes/mast/dist/img/cuny-logo-dark.png",
+            "description": "Second round of funding supports projects that advance AI literacy, ethics, workforce readiness, curriculum innovation, and student success."
+        },
+        {
             "title": "Brooklyn College Celebrates 10 Years of the CUNY Haitian Studies Institute",
             "read_more_link": "https://www.brooklyn.edu/bc-news/brooklyn-college-celebrates-10-years-of-the-cuny-haitian-studies-institute/",
             "image_reference": "../wp-content/themes/mast/dist/img/cuny-logo-dark.png",
@@ -548,15 +554,23 @@
             "read_more_link": "https://www.brooklyn.edu/bc-news/brooklyn-college-hosts-second-annual-perinatal-mental-health-summit-in-brownsville/",
             "image_reference": "../wp-content/themes/mast/dist/img/cuny-logo-dark.png",
             "description": "Daylong convening brings together 200 clinicians, researchers, and community leaders to advance equitable, trauma-informed care for parents, infants, and families."
-        },
-        {
-            "title": "Brooklyn College Hosts Urgent Discussion on Black Maternal Health Crisis",
-            "read_more_link": "https://www.brooklyn.edu/bc-news/brooklyn-college-hosts-urgent-discussion-on-black-maternal-health-crisis/",
-            "image_reference": "../wp-content/themes/mast/dist/img/cuny-logo-dark.png",
-            "description": "The event, attended by students, faculty, staff, and community members, was held in conjunction with the 2026 Perinatal Mental Health Summit at the Greg Jackson Center for Brownsville."
         }
     ],
     "sph": [
+        {
+            "title": "Meet the 2026 CUNY SPH Alumni Excellence Awardees",
+            "read_more_link": "https://sph.cuny.edu/life-at-sph/news/2026/12/02/2026-alumni-excellence-awardees/",
+            "image_reference": "https://sph.cuny.edu/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-11.57.22-AM-300x300.jpeg",
+            "description": "The CUNY SPH Office of Alumni Relations and the CUNY SPH Foundation are pleased to announce the recipients of the 2026 CUNY SPH Alumni Excellence Awards. Four alumni were selected from 48 MPH/MS and 11 PhD/DrPh nominations by a committee of faculty and Foundation board members. The awardees were sel...",
+            "date": "Dec. 2, 2026"
+        },
+        {
+            "title": "Nature Medicine Commission issues five principles for health information integrity",
+            "read_more_link": "https://sph.cuny.edu/life-at-sph/news/2026/12/02/five-principles-health-information-integrity/",
+            "image_reference": "https://sph.cuny.edu/wp-content/uploads/2026/12/AdobeStock_1946903552-300x169.jpeg",
+            "description": "Commission framework responds to the growing role of AI and digital platforms in health decisions\nNew York, NY | December 2, 2026 \u2013 As artificial intelligence (AI) and digital platforms change how people look up symptoms, weigh treatments, and make health decisions, the CUNY Graduate School of Pub...",
+            "date": "Dec. 2, 2026"
+        },
         {
             "title": "Study offers lessons for preventing fraud in online HIV research",
             "read_more_link": "https://sph.cuny.edu/life-at-sph/news/2026/11/24/preventing-fraud-in-online-hiv-research/",
@@ -682,20 +696,6 @@
             "image_reference": "https://sph.cuny.edu/wp-content/uploads/2026/10/AdobeStock_570792034-300x238.jpeg",
             "description": "A study co-authored by CUNY SPH researchers examines clinical research efforts to support vaginal birth after cesarean (VBAC) through interventions focused on the social, institutional, and individual-level factors of birth decisions and outcomes.\nIn the scoping review, doctoral candidate Nicola Tav...",
             "date": "Oct. 7, 2026"
-        },
-        {
-            "title": "How Kenya and Uganda are strengthening essential medicines supply chains",
-            "read_more_link": "https://sph.cuny.edu/life-at-sph/news/2026/10/07/kenya-uganda-essential-medicines/",
-            "image_reference": "https://sph.cuny.edu/wp-content/uploads/2026/10/AdobeStock_92464415-300x201.jpeg",
-            "description": "A new study by doctoral student Maabo Kludze and Assistant Professor Mustafa Hussein examines how Kenya and Uganda are working to improve access to essential medicines.\nPublished in Global Health Action, the scoping review identifies three strategies that may help strengthen medicines supply chains ...",
-            "date": "Oct. 7, 2026"
-        },
-        {
-            "title": "Study examines inequities in high school binge drinking",
-            "read_more_link": "https://sph.cuny.edu/life-at-sph/news/2026/09/29/study-examines-inequities-in-high-school-binge-drinking/",
-            "image_reference": "https://sph.cuny.edu/wp-content/uploads/2026/09/AdobeStock_44164859-300x196.jpeg",
-            "description": "A study by CUNY SPH Distinguished Professor Luisa N. Borrell and York College Adjunct Assistant Professor Thinh Toan Vu found that the estimated likelihood of binge drinking was unevenly distributed across groups of high school students, with the highest estimates among 12th graders who identified a...",
-            "date": "Sep. 29, 2026"
         }
     ],
     "hostos": [
@@ -1126,6 +1126,20 @@
     ],
     "sps": [
         {
+            "title": "In Memoriam: Professor Neil Harbus",
+            "date": "December 03, 2026",
+            "read_more_link": "https://sps.cuny.edu/about/news/in-memoriam-professor-neil-harbus",
+            "image_reference": "https://sps.cuny.edu/sites/default/files/styles/medium/public/news/neil_harbus_square2_0.jpg?itok=UuRhu5jS",
+            "description": "As the CUNY SPS community mourns the loss of beloved faculty member Professor Neil Harbus, colleagues from the Disability Studies programs shared fond memories of his many contributions to the School and the disability community."
+        },
+        {
+            "title": "Season of Giving Stars: Lisa Angel Ray",
+            "date": "November 30, 2026",
+            "read_more_link": "https://sps.cuny.edu/about/news/season-of-giving-stars-lisa-angel-ray",
+            "image_reference": "https://sps.cuny.edu/sites/default/files/styles/medium/public/news/CUNY-SPS-alum-and-Season%20of%20Giving%20Star%20Lisa%20Angel%20Ray.jpg?itok=c6d_Zod9",
+            "description": "CUNY SPS launches its Season of Giving with #CUNYTuesday, and highlights the inspiring story of alum Lisa Angel Ray (MA Disability Studies '26)."
+        },
+        {
             "title": "Building Joyful Futures: A Youth Studies Faculty Member and Activist Seeks to Educate\u2014and Inspire\u2014A New Generation of Leaders",
             "date": "November 19, 2026",
             "read_more_link": "https://sps.cuny.edu/about/news/building-joyful-futures-a-youth-studies-faculty-member-and-activist-seeks-to-educateand",
@@ -1250,20 +1264,6 @@
             "read_more_link": "https://sps.cuny.edu/about/news/cuny-sps-office-of-student-life-hosts-graduation-ceremonies-honoring-schools-diverse",
             "image_reference": "https://sps.cuny.edu/sites/default/files/styles/medium/public/news/CUNY-SPS-Lavender-Graduation-2026.jpg?itok=KnyoJ9Lu",
             "description": "CUNY SPS's Office of Student Life hosted its second annual Lavender Graduation and sixth annual Black Student Union Graduation, honoring the Class of 2026 LGBTQIA+ and Black graduates with hybrid celebrations."
-        },
-        {
-            "title": "CUNY SPS SEEK Students and Grads Observe 60th Anniversary of CUNY Program at School\u2019s 3rd  Annual End of Year Celebration",
-            "date": "May 19, 2026",
-            "read_more_link": "https://sps.cuny.edu/about/news/cuny-sps-seek-students-and-grads-observe-60th-anniversary-of-cuny-program-at-schools-3rd",
-            "image_reference": "https://sps.cuny.edu/sites/default/files/styles/medium/public/news/CUNY-SPS-2026-End-of-Year-Celebration_0.jpg?itok=xsOcby6A",
-            "description": "On May 13, CUNY SPS held its third annual SEEK End of Year Celebration, honoring graduate and student achievements while marking the SEEK program's 60th anniversary with a ceremony featuring multiple activities."
-        },
-        {
-            "title": "CUNY SPS Honors Our Dedicated Student Nurses During National Nurses Week and Month",
-            "date": "May 11, 2026",
-            "read_more_link": "https://sps.cuny.edu/about/news/cuny-sps-honors-our-dedicated-student-nurses-during-national-nurses-week-and-month",
-            "image_reference": "https://sps.cuny.edu/sites/default/files/styles/medium/public/news/nurse%20heart%20square600.JPG?itok=PiZeOqOc",
-            "description": "CUNY SPS marks National Nurses Week and Month this May with a spotlight on two student nurses from the School's acclaimed BS in Nursing program, who share their career journey and how their education is helping them achieve their goals."
         }
     ],
     "qcc": [
@@ -1629,6 +1629,34 @@
     ],
     "macaly": [
         {
+            "title": "Civic Futures Lab Showcase Celebrates a Year of Community-Driven Change",
+            "date": "6/24/2026",
+            "read_more_link": "https://macaulay.cuny.edu/news-and-events/civic-futures-lab-showcase-celebrates-a-year-of-community-driven-change/",
+            "image_reference": "https://macaulay.cuny.edu/wp-content/uploads/2026/06/Civic-Futures-Lab-Spring-2026-Expo-667x375.jpeg",
+            "description": "On May 1, 2026, the twenty-sevenCivic Futures Labmembers and dozens of community members from across NYC came together to share five distinct projects focused on addressing housing affordability and accessibility in our city. The projects on display included:"
+        },
+        {
+            "title": "A History-Making Moment: Our 25th Anniversary Gala",
+            "date": "5/07/2026",
+            "read_more_link": "https://macaulay.cuny.edu/news-and-events/a-history-making-moment-our-25th-anniversary-gala/",
+            "image_reference": "https://macaulay.cuny.edu/wp-content/uploads/2026/05/2026-25th-Anniversary-Gala-web-2-667x375.jpeg",
+            "description": "A recap of the 25th Anniversary Gala of Macaulay Honors College."
+        },
+        {
+            "title": "Datathon Winners Reimagine a Greener, More Livable NYC",
+            "date": "10/29/2026",
+            "read_more_link": "https://macaulay.cuny.edu/news-and-events/datathon-winners-reimagine-a-greener-more-livable-nyc/",
+            "image_reference": "https://macaulay.cuny.edu/wp-content/uploads/2026/10/Datathon2026-667x375.jpeg",
+            "description": "80 students analyzed data related to congestion pricing in the Fall 2026 Macaulay Honors College Datathon: Reimagining NYC. Participants identified patterns, proposed novel designs, and presented findings that could help make New York City more livable."
+        },
+        {
+            "title": "Leadership Means Community and Connection",
+            "date": "10/19/2026",
+            "read_more_link": "https://macaulay.cuny.edu/news-and-events/leadership-means-community-and-connection/",
+            "image_reference": "https://macaulay.cuny.edu/wp-content/uploads/2026/10/FrenkliJahaj_CollaborativeWellness2025-667x375.jpg",
+            "description": "Frenkli Jahaj '27 (Baruch College) combines community service with leadership. He is a participant in an Accenture internship program, a peer mentor and a member of the Collaborative Wellness initiative."
+        },
+        {
             "title": "Two Voices of Global Impact Named 2026 Commencement Speakers",
             "date": "5/01/2026",
             "read_more_link": "https://macaulay.cuny.edu/news-and-events/two-voices-of-global-impact-named-2026-commencement-speakers/",
@@ -1739,37 +1767,79 @@
             "read_more_link": "https://macaulay.cuny.edu/calendar-of-events/alumni-ball-listing/",
             "image_reference": "https://macaulay.cuny.edu/wp-content/uploads/2026/08/mhc_alumniball_slider-667x375.png",
             "description": "One Night. One Community. Twenty-Five Years.\n\nJoin us for the First-Ever Macaulay Honors College 25th Anniversary Alumni Ball Thursday, November 5th, 6:00 PM at The Bowery Hotel"
-        },
-        {
-            "title": "Creativity in Motion: Zeehan Wazed '13 Captures New York's Energy",
-            "date": "8/25/2026",
-            "read_more_link": "https://macaulay.cuny.edu/news-and-events/creativity-in-motion-zeehan-wazed-13-captures-new-yorks-energy/",
-            "image_reference": "https://macaulay.cuny.edu/wp-content/uploads/2026/09/Zeehan-Wazed-13-667x375.jpeg",
-            "description": "An interview with New York City multidisciplinary artist Zeehan Wazed '13 (Baruch)."
-        },
-        {
-            "title": "Macaulay Students Excel in New Harvard Summer Partnership",
-            "date": "8/13/2026",
-            "read_more_link": "https://macaulay.cuny.edu/news-and-events/macaulay-students-excel-in-new-harvard-summer-partnership/",
-            "image_reference": "https://macaulay.cuny.edu/wp-content/uploads/2026/08/2926HarvardSummerSchool-667x375.jpg",
-            "description": "A group of Macaulay students earned college credit through Harvard Summer School program, facilitated by a new Macaulay partnership with the Harvard Division of Continuing Education (DCE). Students share their impressions of the experience."
-        },
-        {
-            "title": "Civic Futures Lab Showcase Celebrates a Year of Community-Driven Change",
-            "date": "6/24/2026",
-            "read_more_link": "https://macaulay.cuny.edu/news-and-events/civic-futures-lab-showcase-celebrates-a-year-of-community-driven-change/",
-            "image_reference": "https://macaulay.cuny.edu/wp-content/uploads/2026/06/Civic-Futures-Lab-Spring-2026-Expo-667x375.jpeg",
-            "description": "On May 1, 2026, the twenty-sevenCivic Futures Labmembers and dozens of community members from across NYC came together to share five distinct projects focused on addressing housing affordability and accessibility in our city. The projects on display included:"
-        },
-        {
-            "title": "A History-Making Moment: Our 25th Anniversary Gala",
-            "date": "5/07/2026",
-            "read_more_link": "https://macaulay.cuny.edu/news-and-events/a-history-making-moment-our-25th-anniversary-gala/",
-            "image_reference": "https://macaulay.cuny.edu/wp-content/uploads/2026/05/2026-25th-Anniversary-Gala-web-2-667x375.jpeg",
-            "description": "A recap of the 25th Anniversary Gala of Macaulay Honors College."
         }
     ],
     "lehman": [
+        {
+            "title": "Lehman Alumna\u2019s Work Empowering Bronx Students Featured in Emmy-Winning News Story",
+            "date": "November 18, 2026",
+            "read_more_link": "https://www.lehman.cuny.edu/news/2026/Lehman-Alumnas-Work-Empowering-Bronx-Students-Featured-in-Emmy-Winning-News-Story.php",
+            "image_reference": "https://www.lehman.cuny.edu/media/Lehman-College-Website/Site-Assets/Images/News/2026/Fatimah-Ali.jpg",
+            "description": "Educator Fatimah Ali helps students realize their potential by making mindfulness and mental health a learning goal"
+        },
+        {
+            "title": "School of Business Spotlight: Muhdee Nawab '26",
+            "date": "November 18, 2026",
+            "read_more_link": "https://www.lehman.cuny.edu/news/2026/-School-of-Business-Spotlight-Muhdee-Nawab-26.php",
+            "image_reference": "https://www.lehman.cuny.edu/media/Lehman-College-Website/Site-Assets/Images/News/2026/Nawab-Muhdee.jpg",
+            "description": "\u201cYou have the opportunity to shine so much brighter than you ever could at another school\u201d"
+        },
+        {
+            "title": "Sarah S. Ohmer Receives Prestigious 2026 Gloria E. Anzald\u00faa Book Prize",
+            "date": "November 17, 2026",
+            "read_more_link": "https://www.lehman.cuny.edu/news/2026/Sarah-S-Ohmer-Receives-Prestigious-2026-Gloria-E-Anzaldua-Book-Prize.php",
+            "image_reference": "https://www.lehman.cuny.edu/media/Lehman-College-Website/Site-Assets/Images/News/2026/58E4BEEB-A4D8-41F4-9376-A81732211686_1_201_a.jpeg",
+            "description": "Award highlights Ohmer\u2019s innovative interdisciplinary approach"
+        },
+        {
+            "title": "Retirement for Pioneering Plant Scientist Includes Publishing, Mentoring",
+            "date": "November 13, 2026",
+            "read_more_link": "https://www.lehman.cuny.edu/news/2026/Retirement-for-Pioneering-Plant-Scientist-Includes-Publishing-Mentoring.php",
+            "image_reference": "https://www.lehman.cuny.edu/media/Lehman-College-Website/Site-Assets/Images/News/2026/Eli-retirement.jpeg",
+            "description": "Eleanore Wurtzel won't be retiring from science"
+        },
+        {
+            "title": "In Age of AI, \u2018Old Fashioned Physics\u2019 Is Still Required, Says Daniel Kabat in New York Times",
+            "date": "December 3, 2026",
+            "read_more_link": "https://www.lehman.cuny.edu/news/2026/In-Age-of-AI-Old-Fashioned-Physics-Is-Still-Required-Says-Daniel-Kabat-in-New-York-Times.php",
+            "image_reference": "https://www.lehman.cuny.edu/media/Lehman-College-Website/Site-Assets/Images/News/2026/Dan-Kabat-960x639.jpg",
+            "description": "Good science requires human comprehension"
+        },
+        {
+            "title": "Bronx Institute Families Celebrate at New York Botanical Garden\u2019s Holiday Train Show",
+            "date": "December 3, 2026",
+            "read_more_link": "https://www.lehman.cuny.edu/news/2026/Bronx-Institute-Families-Celebrate-at-New-York-Botanical-Gardens-Holiday-Train-Show.php",
+            "image_reference": "https://www.lehman.cuny.edu/media/Lehman-College-Website/Site-Assets/Images/News/2026/GEARUP-nybg.jpeg",
+            "description": "More than 700 attendees at exclusive GEAR UP event"
+        },
+        {
+            "title": "Lehman Weekly December 1-7: A CUNY Tuesday to Remember",
+            "date": "December 2, 2026",
+            "read_more_link": "https://www.lehman.cuny.edu/news/2026/Lehman-Weekly-December-1-7-A-CUNY-Tuesday-to-Remember.php",
+            "image_reference": "https://www.lehman.cuny.edu/media/Lehman-College-Website/Site-Assets/Images/News/2026/give.png",
+            "description": "A CUNY Tuesday to Remember"
+        },
+        {
+            "title": "Jason Noble Shares His Experience in \u2018Patient as Professor\u2019 Series",
+            "date": "November 30, 2026",
+            "read_more_link": "https://www.lehman.cuny.edu/news/2026/Jason-Noble-Shares-His-Experience-in-Patient-as-Professor-Series.php",
+            "image_reference": "https://www.lehman.cuny.edu/media/Lehman-College-Website/Site-Assets/Images/News/2026/Jason-DrRubin-Columbia-Nov30.jpg",
+            "description": "Healing requires a human touch"
+        },
+        {
+            "title": "Sociology Professor Esther Wilder Honored for Advancing Numeracy Education",
+            "date": "November 12, 2026",
+            "read_more_link": "https://www.lehman.cuny.edu/news/2026/Sociology-Professor-Esther-Wilder-Honored-for-Advancing-Numeracy-Education.php",
+            "image_reference": "https://www.lehman.cuny.edu/media/School-of-Education/SchoolCollege-Collaborative/Images-/LS-137-2018-Esther-Wilder-Headshot_066-X4-1.jpg",
+            "description": "Lehman is now a national hub for data analysis training"
+        },
+        {
+            "title": "Lehman Weekly November 10-16: Smashing Success",
+            "date": "November 11, 2026",
+            "read_more_link": "https://www.lehman.cuny.edu/news/2026/Lehman-Weekly-November-10-16-Smashing-Success.php",
+            "image_reference": "https://www.lehman.cuny.edu/media/Lehman-College-Website/Site-Assets/Images/News/2026/pumpkin-smash.png",
+            "description": "Smashing Success"
+        },
         {
             "title": "New NIH Grants are SuRE to Advance Student Research in Chemistry, Biology",
             "date": "November 10, 2026",
@@ -1839,79 +1909,23 @@
             "read_more_link": "https://www.lehman.cuny.edu/news/2026/Tis-The-Season-Lehman-College-Hosts-Second-Annual-Holiday-Market.php",
             "image_reference": "https://www.lehman.cuny.edu/media/Lehman-College-Website/resources/images/Communications-and-Marketing/holiday-market.jpg",
             "description": "Bronx Small Business Development Center and NYSTEC IgniteU Help Power Student-Owned Business Showcase"
-        },
-        {
-            "title": "From Glucose Metabolism to Sprinting: Lehman Takes on Sports Science",
-            "date": "November 23, 2026",
-            "read_more_link": "https://www.lehman.cuny.edu/news/2026/From-Glucose-Metabolism-to-Sprinting-Lehman-Takes-on-Sports-Science.php",
-            "image_reference": "https://www.lehman.cuny.edu/media/Lehman-College-Website/Site-Assets/Images/News/2026/EXSCIconference-Story.png",
-            "description": "Students and faculty share research at regional sports medicine conference"
-        },
-        {
-            "title": "Lehman Food Pantry Marks 10 Years at Annual Thanksgiving Giveaway",
-            "date": "November 20, 2026",
-            "read_more_link": "https://www.lehman.cuny.edu/news/2026/Lehman-Food-Pantry-Marks-10-Years-at-Annual-Thanksgiving-Giveaway.php",
-            "image_reference": "https://www.lehman.cuny.edu/media/Lehman-College-Website/Site-Assets/Images/News/2026/Thanksgiving-Giveaway-(1).jpg",
-            "description": "Campus resource grew out of a student-led campaign"
-        },
-        {
-            "title": "Lehman Weekly November 17-23: Students! Get Your Free Turkey - This Thursday!",
-            "date": "November 18, 2026",
-            "read_more_link": "https://www.lehman.cuny.edu/news/2026/Lehman-Weekly-November-17-23-Students-Get-Your-Free-Turkey---This-Thursday.php",
-            "image_reference": "https://www.lehman.cuny.edu/media/Lehman-College-Website/Site-Assets/Images/News/2026/Marte.png",
-            "description": "Students! Get Your Free Turkey - This Thursday!"
-        },
-        {
-            "title": "The Future of Work Is AI\u2014and Human",
-            "date": "November 18, 2026",
-            "read_more_link": "https://www.lehman.cuny.edu/news/2026/The-Future-of-Work-Is-AIand-Human.php",
-            "image_reference": "https://www.lehman.cuny.edu/media/Lehman-College-Website/Site-Assets/Images/News/2026/future-of-work.jpeg",
-            "description": "Conference explores what employers really want and how colleges can prepare students for the changing workplace"
-        },
-        {
-            "title": "Lehman Alumna\u2019s Work Empowering Bronx Students Featured in Emmy-Winning News Story",
-            "date": "November 18, 2026",
-            "read_more_link": "https://www.lehman.cuny.edu/news/2026/Lehman-Alumnas-Work-Empowering-Bronx-Students-Featured-in-Emmy-Winning-News-Story.php",
-            "image_reference": "https://www.lehman.cuny.edu/media/Lehman-College-Website/Site-Assets/Images/News/2026/Fatimah-Ali.jpg",
-            "description": "Educator Fatimah Ali helps students realize their potential by making mindfulness and mental health a learning goal"
-        },
-        {
-            "title": "How Do Women Build Peace?",
-            "date": "November 2, 2026",
-            "read_more_link": "https://www.lehman.cuny.edu/news/2026/How-Do-Women-Build-Peace.php",
-            "image_reference": "https://www.lehman.cuny.edu/media/Lehman-College-Website/Site-Assets/Images/News/2026/Through-Her-Lens_group.jpeg",
-            "description": "UN photography exhibition at Lehman highlights women\u2019s efforts across the globe"
-        },
-        {
-            "title": "Lehman Weekly October 26-November 2: Student Leaders Take Texas",
-            "date": "October 29, 2026",
-            "read_more_link": "https://www.lehman.cuny.edu/news/2026/Lehman-Weekly-October-26-November-2-Student-Leaders-Take-Texas.php",
-            "image_reference": "https://www.lehman.cuny.edu/media/Lehman-College-Website/Site-Assets/Images/News/2026/CPR2.jpg",
-            "description": "Student Leaders Take Texas"
-        },
-        {
-            "title": "School of Business Spotlight: Muhdee Nawab '26",
-            "date": "November 18, 2026",
-            "read_more_link": "https://www.lehman.cuny.edu/news/2026/-School-of-Business-Spotlight-Muhdee-Nawab-26.php",
-            "image_reference": "https://www.lehman.cuny.edu/media/Lehman-College-Website/Site-Assets/Images/News/2026/Nawab-Muhdee.jpg",
-            "description": "\u201cYou have the opportunity to shine so much brighter than you ever could at another school\u201d"
-        },
-        {
-            "title": "Sarah S. Ohmer Receives Prestigious 2026 Gloria E. Anzald\u00faa Book Prize",
-            "date": "November 17, 2026",
-            "read_more_link": "https://www.lehman.cuny.edu/news/2026/Sarah-S-Ohmer-Receives-Prestigious-2026-Gloria-E-Anzaldua-Book-Prize.php",
-            "image_reference": "https://www.lehman.cuny.edu/media/Lehman-College-Website/Site-Assets/Images/News/2026/58E4BEEB-A4D8-41F4-9376-A81732211686_1_201_a.jpeg",
-            "description": "Award highlights Ohmer\u2019s innovative interdisciplinary approach"
-        },
-        {
-            "title": "Retirement for Pioneering Plant Scientist Includes Publishing, Mentoring",
-            "date": "November 13, 2026",
-            "read_more_link": "https://www.lehman.cuny.edu/news/2026/Retirement-for-Pioneering-Plant-Scientist-Includes-Publishing-Mentoring.php",
-            "image_reference": "https://www.lehman.cuny.edu/media/Lehman-College-Website/Site-Assets/Images/News/2026/Eli-retirement.jpeg",
-            "description": "Eleanore Wurtzel won't be retiring from science"
         }
     ],
     "law": [
+        {
+            "title": "CUNY Law Helps Immigrant Families Pre-Plan Child Custody",
+            "date": "",
+            "read_more_link": "https://www.law.cuny.edu/newsroom_post/cuny-law-helps-immigrant-families-pre-plan-child-custody/",
+            "image_reference": "https://www.law.cuny.edu/wp-content/uploads/page-assets/newsroom_post/cuny-law-helps-immigrant-families-pre-plan-child-custody/Immigration_and_Customs_Enforcement_US_badge_-_Special_Agent.jpg",
+            "description": "Through CUNY Law\u2019s Emergency Planning with Parents Who Fear Deportation project, students, alumni, and faculty work alongside community organizations to help immigrant parents protect their rights and plan for their children\u2019s care\u2026"
+        },
+        {
+            "title": "Strengthening Democracy and Learning Across Borders",
+            "date": "",
+            "read_more_link": "https://www.law.cuny.edu/newsroom_post/institute-hosts-workshop-series-to-strengthen-democracy-and-learning-across-borders/",
+            "image_reference": "https://www.law.cuny.edu/wp-content/uploads/2026/11/Rebe-member.png",
+            "description": "CUNY Law\u2019s Institute on Gender, Law, and Transformative Peace launched Stories from the Frontlines, a transnational workshop series bringing together activists, legal advocates, and movement leaders across Kenya, Brazil, and the United\u2026"
+        },
         {
             "title": "Two CUNY Law Professors Appointed to Mayor\u2019s Advisory Committee on the Judiciary",
             "date": "",
@@ -2037,20 +2051,6 @@
             "read_more_link": "https://www.law.cuny.edu/newsroom_post/professor-ramzi-kassem-appointed-chief-counsel-to-mayor-zohran-mamdani/",
             "image_reference": "https://www.law.cuny.edu/wp-content/uploads/page-assets/newsroom_post/professor-ramzi-kassem-appointed-chief-counsel-to-mayor-zohran-mamdani/download.jpeg",
             "description": "CUNY Law clinical professor, CLEAR founder, and former White House advisor appointed to senior City Hall role"
-        },
-        {
-            "title": "Shaping the Environmental Future of Western Queens: CUER, Community Power, and a New Chapter at CUNY Law",
-            "date": "",
-            "read_more_link": "https://www.law.cuny.edu/newsroom_post/shaping-the-environmental-future-of-western-queens-cuer-community-power-and-a-new-chapter-at-cuny-law/",
-            "image_reference": "https://www.law.cuny.edu/wp-content/uploads/page-assets/shaping-the-environmental-future-of-western-queens-cuer-community-power-and-a-new-chapter-at-cuny-law/2025-12-08_The_Environmental_Future_Of_Western_Queens-30-of-33-scaled.jpg",
-            "description": "Celebrating and carrying forward the legacy of Professor Rebecca Bratspies and the Center for Urban Environmental Reform"
-        },
-        {
-            "title": "CUNY Law Hosts Cheryl Harris for a Campus Dialogue on Law, History, and Power",
-            "date": "",
-            "read_more_link": "https://www.law.cuny.edu/newsroom_post/cuny-law-hosts-cheryl-harris-for-a-campus-dialogue-on-law-history-and-power/",
-            "image_reference": "https://www.law.cuny.edu/wp-content/uploads/page-assets/newsroom_post/cuny-law-hosts-cheryl-harris-for-a-campus-dialogue-on-law-history-and-power/2025-11-19_Critical_Race_Theory_A_Critical_Tool_In_Hard_Times_Cheryl_Harris-4-of-14-scaled-e1765297450542.jpg",
-            "description": "Harris, a leading scholar of Critical Race Theory engaged the community in wide-ranging discussion of frameworks guiding contemporary legal analysis."
         }
     ],
     "ccny": [
@@ -2177,6 +2177,48 @@
     ],
     "bmcc": [
         {
+            "title": "BMCC Public Health Academy Students Put Classroom Lessons Into Practice in Cape Town",
+            "date": "November 6, 2026",
+            "read_more_link": "https://www.bmcc.cuny.edu/news/bmcc-public-health-academy-students-put-classroom-lessons-into-practice-in-cape-town/",
+            "image_reference": "https://www.bmcc.cuny.edu/wp-content/uploads/2026/11/HealthStudies_0002_Langa-Tour-3-300x200.jpg",
+            "description": "Service-learning program placed Public Health Academy students  alongside community health workers, nurses and peer educators."
+        },
+        {
+            "title": "Manhattan EOC Announces Renewal of TRIO EOC Funding",
+            "date": "October 5, 2026",
+            "read_more_link": "https://www.bmcc.cuny.edu/news/manhattan-eoc-announces-renewal-of-trio-eoc-funding/",
+            "image_reference": "https://www.bmcc.cuny.edu/wp-content/uploads/2026/10/meoc-10022026b-300x169.jpg",
+            "description": "This five-year award from 2026 to 2031 totaling $1,299,200, will support eligible adult residents of Manhattan and the Bronx as they pursue post-secondary education, workforce training, and opportunities for career advancement."
+        },
+        {
+            "title": "BMCC Receives $456,657 NSF Grant for Undergraduate Research Program",
+            "date": "September 29, 2026",
+            "read_more_link": "https://www.bmcc.cuny.edu/news/bmcc-receives-456657-nsf-grant-for-undergraduate-research-program/",
+            "image_reference": "https://www.bmcc.cuny.edu/wp-content/uploads/2026/09/NSF-Grant-26-300x200.jpg",
+            "description": "Students will work directly with faculty mentors on research in plant chemical biology, including experimental and computational projects."
+        },
+        {
+            "title": "BMCC English Professor Jason Schneiderman Receives Prestigious Poetry Foundation Award",
+            "date": "November 3, 2026",
+            "read_more_link": "https://www.bmcc.cuny.edu/news/bmcc-english-professor-jason-schneiderman-receives-prestigious-poetry-foundation-award/",
+            "image_reference": "https://www.bmcc.cuny.edu/wp-content/uploads/2026/11/jason-thumb.jpg",
+            "description": "Schneiderman was honored for the 2026 Pegasus Award for Poetry Criticism at Chicago ceremony"
+        },
+        {
+            "title": "BMCC Hosts Greater New York Chamber Business Expo and Conference",
+            "date": "September 25, 2026",
+            "read_more_link": "https://www.bmcc.cuny.edu/news/bmcc-hosts-greater-new-york-chamber-business-expo-and-conference/",
+            "image_reference": "https://www.bmcc.cuny.edu/wp-content/uploads/2026/09/NY-CHAMBER.jpg",
+            "description": "More than 60 companies and organizations participated in the expo, where students had opportunities to meet employers, learn about industries and explore internships and careers."
+        },
+        {
+            "title": "BMCC UMLA Students Explore History, Culture and Community in Ghana",
+            "date": "September 24, 2026",
+            "read_more_link": "https://www.bmcc.cuny.edu/news/bmcc-umla-students-explore-history-culture-and-community-in-ghana/",
+            "image_reference": "https://www.bmcc.cuny.edu/wp-content/uploads/2026/09/ghana-300x282.jpg",
+            "description": "Ghana has significant historical and cultural connections to the African diaspora."
+        },
+        {
             "title": "BMCC Receives Grant to Support Film Internships",
             "date": "September 21, 2026",
             "read_more_link": "https://www.bmcc.cuny.edu/news/bmcc-receives-grant-to-support-film-internships/",
@@ -2273,48 +2315,6 @@
             "read_more_link": "https://www.bmcc.cuny.edu/news/bmcc-early-childhood-center-awarded-1-9-million-to-support-student-parents/",
             "image_reference": "https://bmccprodstroac.blob.core.windows.net/uploads/2023/03/scott.jpg",
             "description": "CCAMPIS program supports low-income student parents by providing access to campus-based child care services"
-        },
-        {
-            "title": "After 56 Years, Video Arts Professor Phil Gries\u2019 Newly Restored \u201cHarlem School 1970\u201d Gets Commercial Release",
-            "date": "August 27, 2026",
-            "read_more_link": "https://www.bmcc.cuny.edu/news/after-56-years-video-arts-professor-phil-gries-newly-restored-harlem-school-1970-gets-commercial-release/",
-            "image_reference": "https://bmccprodstroac.blob.core.windows.net/uploads/2026/08/gries-thumb.jpg",
-            "description": "Earlier this year, Professor Gries presented the direct cinema documentary at the world\u2019s preeminent festival of film restoration in Italy."
-        },
-        {
-            "title": "BMCC Mathematics Professor Claire Wladis Receives $1.1 Million NSF Grant to Study Effective Ways to Teach Equivalent Equations",
-            "date": "August 26, 2026",
-            "read_more_link": "https://www.bmcc.cuny.edu/news/bmcc-mathematics-professor-claire-wladis-receives-1-1-million-nsf-grant-to-study-algebras-role-as-barrier-to-stem-degrees/",
-            "image_reference": "https://bmccprodstroac.blob.core.windows.net/uploads/2026/08/cwaladis-thumbnail.jpg",
-            "description": "Strengthening students\u2019 understanding of equations has the potential to expand and strengthen the STEM workforce."
-        },
-        {
-            "title": "Five BMCC Students Named 2026/2027 Kaplan Leadership Scholars",
-            "date": "November 6, 2026",
-            "read_more_link": "https://www.bmcc.cuny.edu/news/five-bmcc-students-named-2026-kaplan-leadership-scholars/",
-            "image_reference": "https://bmccprodstroac.blob.core.windows.net/uploads/2026/01/campus-thumb-grant.jpg",
-            "description": "BMCC has the most 2026 scholars of any college in the Kaplan program."
-        },
-        {
-            "title": "BMCC Public Health Academy Students Put Classroom Lessons Into Practice in Cape Town",
-            "date": "November 6, 2026",
-            "read_more_link": "https://www.bmcc.cuny.edu/news/bmcc-public-health-academy-students-put-classroom-lessons-into-practice-in-cape-town/",
-            "image_reference": "https://bmccprodstroac.blob.core.windows.net/uploads/2026/11/HealthStudies_0002_Langa-Tour-3-300x200.jpg",
-            "description": "Service-learning program placed Public Health Academy students  alongside community health workers, nurses and peer educators."
-        },
-        {
-            "title": "Manhattan EOC Announces Renewal of TRIO EOC Funding",
-            "date": "October 5, 2026",
-            "read_more_link": "https://www.bmcc.cuny.edu/news/manhattan-eoc-announces-renewal-of-trio-eoc-funding/",
-            "image_reference": "https://bmccprodstroac.blob.core.windows.net/uploads/2026/10/meoc-10022026b-300x169.jpg",
-            "description": "This five-year award from 2026 to 2031 totaling $1,299,200, will support eligible adult residents of Manhattan and the Bronx as they pursue post-secondary education, workforce training, and opportunities for career advancement."
-        },
-        {
-            "title": "BMCC Receives $456,657 NSF Grant for Undergraduate Research Program",
-            "date": "September 29, 2026",
-            "read_more_link": "https://www.bmcc.cuny.edu/news/bmcc-receives-456657-nsf-grant-for-undergraduate-research-program/",
-            "image_reference": "https://bmccprodstroac.blob.core.windows.net/uploads/2026/09/NSF-Grant-26-300x200.jpg",
-            "description": "Students will work directly with faculty mentors on research in plant chemical biology, including experimental and computational projects."
         }
     ],
     "csi": [
@@ -2526,6 +2526,62 @@
     ],
     "hunter": [
         {
+            "title": "A Statement from Hunter College",
+            "date": "November 16, 2026",
+            "read_more_link": "https://www.hunter.cuny.edu/news/a-statement-from-hunter-college-2/?news-feed=spotlight&source=/news/",
+            "image_reference": "https://s29068.pcdn.co/wp-content/uploads/hunter-campus1600-by-900-768x432.jpg.webp",
+            "description": "The Undergraduate Student Government at Hunter College recently cancelled a Cultural Arts Night originally scheduled for Monday, November 16 ..."
+        },
+        {
+            "title": "Hunter Chemist Rein Ulijn Elected to European Academy of Sciences and Arts",
+            "date": "November 11, 2026",
+            "read_more_link": "https://www.hunter.cuny.edu/news/hunter-chemist-rein-ulijn-elected-to-european-academy-of-sciences-and-arts/?news-feed=spotlight&source=/news/",
+            "image_reference": "https://s29068.pcdn.co/wp-content/uploads/rein-ulijn-news-new-768x432.jpg.webp",
+            "description": "Rein Ulijn has been elected to the prestigious European Academy of Sciences and Arts."
+        },
+        {
+            "title": "Hunter Nursing Leaders Earn Recognition for Advancing Equity in Healthcare",
+            "date": "November 11, 2026",
+            "read_more_link": "https://www.hunter.cuny.edu/news/hunter-nursing-leaders-earn-recognition-for-advancing-equity-in-healthcare/?news-feed=spotlight&source=/news/",
+            "image_reference": "https://s29068.pcdn.co/wp-content/uploads/judith-aponte-elsie-jolade-news-768x432.jpg.webp",
+            "description": "Two Hunter-Bellevue School of Nursing faculty members have been selected as Fellows of the Academy of Diversity Leaders in Nursing."
+        },
+        {
+            "title": "Alumni Authors Showcase Highlights Hunter\u2019s Creative Reach",
+            "date": "November 11, 2026",
+            "read_more_link": "https://www.hunter.cuny.edu/news/alumni-authors-showcase-highlights-hunters-creative-reach/?news-feed=spotlight&source=/news/",
+            "image_reference": "https://s29068.pcdn.co/wp-content/uploads/alumni-authors-news-768x432.jpg.webp",
+            "description": "The event drew some 40 alumni authors, up from about 25 in its inaugural year."
+        },
+        {
+            "title": "Hunter Student Wins National Science Poster Award After NASA Internship",
+            "date": "December 2, 2026",
+            "read_more_link": "https://www.hunter.cuny.edu/news/hunter-student-wins-national-science-poster-award-after-nasa-internship/?news-feed=spotlight&source=/news/",
+            "image_reference": "https://s29068.pcdn.co/wp-content/uploads/maliha-chowdhury-news-768x432.jpg.webp",
+            "description": "The award recognized research that Chowdhury conducted during a federally funded summer internship at the Jet Propulsion Laboratory."
+        },
+        {
+            "title": "Hunter Professor Anthony Picciano Honored with National Award in His Name",
+            "date": "December 2, 2026",
+            "read_more_link": "https://www.hunter.cuny.edu/news/hunter-professor-anthony-picciano-honored-with-national-award-in-his-name/?news-feed=spotlight&source=/news/",
+            "image_reference": "https://s29068.pcdn.co/wp-content/uploads/anthony-picciano-news-768x432.jpg.webp",
+            "description": "A national award will carry the name of Anthony G. Picciano, a Hunter College and CUNY Graduate Center professor."
+        },
+        {
+            "title": "With College Unbound, Six Former Hunter Students Rewrite Their Futures",
+            "date": "December 1, 2026",
+            "read_more_link": "https://www.hunter.cuny.edu/news/with-college-unbound-six-former-hunter-students-rewrite-their-futures/?news-feed=spotlight&source=/news/",
+            "image_reference": "https://s29068.pcdn.co/wp-content/uploads/nathalie-dacunto-news-768x432.jpg.webp",
+            "description": "They are mothers, retail workers, small-business managers, and community advocates whose paths to a college degree were interrupted by the ..."
+        },
+        {
+            "title": "Hunter Program Helped Human Biology Graduate Discover Passion for Research",
+            "date": "November 9, 2026",
+            "read_more_link": "https://www.hunter.cuny.edu/news/hunter-program-helped-human-biology-graduate-discover-passion-for-research/?news-feed=spotlight&source=/news/",
+            "image_reference": "https://s29068.pcdn.co/wp-content/uploads/nishat-islam-news-768x432.jpg.webp",
+            "description": "Nishat Islam \u201926 is working in a laboratory at Weill Cornell Medicine, studying the relationship between the gut microbiome and human health."
+        },
+        {
             "title": "Hunter Earns Accreditation for Applied Behavior Analysis Master\u2019s Degree",
             "date": "November 5, 2026",
             "read_more_link": "https://www.hunter.cuny.edu/news/hunter-earns-accreditation-for-applied-behavior-analysis-masters-degree/?news-feed=spotlight&source=/news/",
@@ -2608,62 +2664,6 @@
             "read_more_link": "https://www.hunter.cuny.edu/news/inside-the-second-floor-of-the-leon-and-toby-cooperman-library/?news-feed=spotlight&source=/news/",
             "image_reference": "https://s29068.pcdn.co/wp-content/uploads/leon-toby-cooperman-library-news-768x432.jpg.webp",
             "description": "Hundreds of students, alumni, donors, faculty, elected officials, and college leaders gathered inside the Leon and Toby Cooperman Library."
-        },
-        {
-            "title": "Hunter Celebrates 50 Years of The Frederick Loewe Theatre",
-            "date": "November 18, 2026",
-            "read_more_link": "https://www.hunter.cuny.edu/news/hunter-celebrates-50-years-of-the-frederick-loewe-theatre/?news-feed=spotlight&source=/news/",
-            "image_reference": "https://s29068.pcdn.co/wp-content/uploads/alice-childress-play-news-768x432.jpg.webp",
-            "description": "Hunter College will celebrate the 50th anniversary of the Frederick Loewe Theatre on November 19."
-        },
-        {
-            "title": "Hunter Nursing Faculty Members Named Global Fellows of Korean University",
-            "date": "November 18, 2026",
-            "read_more_link": "https://www.hunter.cuny.edu/news/hunter-nursing-faculty-members-named-global-fellows-of-korean-university/?news-feed=spotlight&source=/news/",
-            "image_reference": "https://s29068.pcdn.co/wp-content/uploads/tara-heagele-ellen-mccabe-news-768x432.jpg.webp",
-            "description": "Associate Professor Tara Heagele and Assistant Professor Ellen McCabe have been named Ewha Global Fellows by Ewha Womans University in Seoul."
-        },
-        {
-            "title": "Hunter Professor Examines How Social Media Amplifies Voices Behind Bars",
-            "date": "November 18, 2026",
-            "read_more_link": "https://www.hunter.cuny.edu/news/hunter-professor-examines-how-social-media-amplifies-voices-behind-bars/?news-feed=spotlight&source=/news/",
-            "image_reference": "https://s29068.pcdn.co/wp-content/uploads/rob-eschmann-calvin-john-smiley-jan-haldipur-news-768x432.jpg.webp",
-            "description": "Hunter College sociology professor Calvin John Smiley has spent years studying the challenges people face when returning home from prison."
-        },
-        {
-            "title": "Hunter Symposium To Explore Legacy of Puerto Rico\u2019s Debt Restructuring Law",
-            "date": "November 18, 2026",
-            "read_more_link": "https://www.hunter.cuny.edu/news/hunter-symposium-to-explore-legacy-of-puerto-ricos-debt-restructuring-law/?news-feed=spotlight&source=/news/",
-            "image_reference": "https://s29068.pcdn.co/wp-content/uploads/promesa-news-768x432.jpg.webp",
-            "description": "A decade after Congress passed the Puerto Rico Oversight, Management, and Economic Stability Act (PROMESA), scholars, policymakers, journalists, ..."
-        },
-        {
-            "title": "A Statement from Hunter College",
-            "date": "November 16, 2026",
-            "read_more_link": "https://www.hunter.cuny.edu/news/a-statement-from-hunter-college-2/?news-feed=spotlight&source=/news/",
-            "image_reference": "https://s29068.pcdn.co/wp-content/uploads/hunter-campus1600-by-900-768x432.jpg.webp",
-            "description": "The Undergraduate Student Government at Hunter College recently cancelled a Cultural Arts Night originally scheduled for Monday, November 16 ..."
-        },
-        {
-            "title": "Hunter Chemist Rein Ulijn Elected to European Academy of Sciences and Arts",
-            "date": "November 11, 2026",
-            "read_more_link": "https://www.hunter.cuny.edu/news/hunter-chemist-rein-ulijn-elected-to-european-academy-of-sciences-and-arts/?news-feed=spotlight&source=/news/",
-            "image_reference": "https://s29068.pcdn.co/wp-content/uploads/rein-ulijn-news-new-768x432.jpg.webp",
-            "description": "Rein Ulijn has been elected to the prestigious European Academy of Sciences and Arts."
-        },
-        {
-            "title": "Hunter Nursing Leaders Earn Recognition for Advancing Equity in Healthcare",
-            "date": "November 11, 2026",
-            "read_more_link": "https://www.hunter.cuny.edu/news/hunter-nursing-leaders-earn-recognition-for-advancing-equity-in-healthcare/?news-feed=spotlight&source=/news/",
-            "image_reference": "https://s29068.pcdn.co/wp-content/uploads/judith-aponte-elsie-jolade-news-768x432.jpg.webp",
-            "description": "Two Hunter-Bellevue School of Nursing faculty members have been selected as Fellows of the Academy of Diversity Leaders in Nursing."
-        },
-        {
-            "title": "Alumni Authors Showcase Highlights Hunter\u2019s Creative Reach",
-            "date": "November 11, 2026",
-            "read_more_link": "https://www.hunter.cuny.edu/news/alumni-authors-showcase-highlights-hunters-creative-reach/?news-feed=spotlight&source=/news/",
-            "image_reference": "https://s29068.pcdn.co/wp-content/uploads/alumni-authors-news-768x432.jpg.webp",
-            "description": "The event drew some 40 alumni authors, up from about 25 in its inaugural year."
         }
     ],
     "jjay": [
