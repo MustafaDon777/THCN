@@ -1,138 +1,90 @@
 [
   {
-    "category": "SPH",
-    "title": "SRJ Hub Student Spotlight: PhD Student Carolyn Brown-Kaiser, MPH",
-    "date": "Oct. 26, 2026",
-    "description": "In this series, we highlight the work of CUNY SPH students dedicated to scholarship, advocacy, and research in the field of sexual and reproductive health and justice.  \n Carolyn Brown-Kaiser, MPH\nA public health researcher dedicated to examining how structural inequities affect access to sexual a...",
-    "link": "https://sph.cuny.edu/life-at-sph/news/2026/10/26/srj-hub-student-spotlight-carolyn-brown-kaiser/",
-    "img_link": "https://sph.cuny.edu/wp-content/uploads/2026/10/IMG_0702-300x240.jpg"
+    "category": "HUNTER",
+    "title": "Hunter Student Wins National Science Poster Award After NASA Internship",
+    "date": "12/02/2026",
+    "description": "The award recognized research that Chowdhury conducted during a federally funded summer internship at the Jet Propulsion Laboratory.",
+    "link": "https://www.hunter.cuny.edu/news/hunter-student-wins-national-science-poster-award-after-nasa-internship/?news-feed=spotlight&source=/news/",
+    "img_link": "https://s29068.pcdn.co/wp-content/uploads/maliha-chowdhury-news-768x432.jpg.webp"
+  },
+  {
+    "category": "HUNTER",
+    "title": "A Statement from Hunter College",
+    "date": "11/16/2026",
+    "description": "The Undergraduate Student Government at Hunter College recently cancelled a Cultural Arts Night originally scheduled for Monday, November 16 ...",
+    "link": "https://www.hunter.cuny.edu/news/a-statement-from-hunter-college-2/?news-feed=spotlight&source=/news/",
+    "img_link": "https://s29068.pcdn.co/wp-content/uploads/hunter-campus1600-by-900-768x432.jpg.webp"
+  },
+  {
+    "category": "BARUC",
+    "title": "Baruch Students to Send Research Experiment to International Space Station",
+    "date": "11/11/2026",
+    "description": "November 11, 2026",
+    "link": "https://newscenter.baruch.cuny.edu/news/baruch-students-sending-research-experiment-to-international-space-station/",
+    "img_link": "https://newscenter.baruch.cuny.edu/wp-content/uploads/sites/24/2026/11/International-Space-Station.gif"
+  },
+  {
+    "category": "LEHMAN",
+    "title": "New NIH Grants are SuRE to Advance Student Research in Chemistry, Biology",
+    "date": "11/10/2026",
+    "description": "Both projects may produce transformative improvements in health care",
+    "link": "https://www.lehman.cuny.edu/news/2026/New-NIH-Grants-are-SuRE-to-Advance-Student-Research-in-Chemistry-Biology.php",
+    "img_link": "https://www.lehman.cuny.edu/media/Lehman-College-Website/Site-Assets/Images/News/2026/Wang-Cheng.png"
+  },
+  {
+    "category": "HUNTER",
+    "title": "Hunter Program Helped Human Biology Graduate Discover Passion for Research",
+    "date": "11/09/2026",
+    "description": "Nishat Islam ’26 is working in a laboratory at Weill Cornell Medicine, studying the relationship between the gut microbiome and human health.",
+    "link": "https://www.hunter.cuny.edu/news/hunter-program-helped-human-biology-graduate-discover-passion-for-research/?news-feed=spotlight&source=/news/",
+    "img_link": "https://s29068.pcdn.co/wp-content/uploads/nishat-islam-news-768x432.jpg.webp"
+  },
+  {
+    "category": "LEHMAN",
+    "title": "Lehman College's School of Continuing and Professional Studies Launches Creative Technologies",
+    "date": "11/24/2026",
+    "description": "Where The Bronx Builds What’s Next: AI courses, monthly seminars, community hackathon, research and development",
+    "link": "https://www.lehman.cuny.edu/news/2026/Lehman-Colleges-School-of-Continuing-and-Professional-Studies-Launches-Creative-Technologies.php",
+    "img_link": "https://www.lehman.cuny.edu/media/Events-Calendar/Images/2026/future-of-work.jpg"
   },
   {
     "category": "BMCC",
-    "title": "BMCC Welcomes Eight New Scholars to Out in Two Program",
-    "date": "October 22, 2026",
-    "description": "Donor-funded Out in Two scholarship program creates supportive community designed to help students graduate in two years.",
-    "link": "https://www.bmcc.cuny.edu/news/bmcc-welcomes-eight-new-scholars-to-out-in-two-program/",
-    "img_link": "https://bmccprodstroac.blob.core.windows.net/uploads/2026/10/thumb-out-in-twoo-300x300.jpg"
+    "title": "BMCC Ranks First in Number of Students who Studied Abroad in 2024-25",
+    "date": "11/23/2026",
+    "description": "Partnership with CIEE has allowed many more students to go abroad.",
+    "link": "https://www.bmcc.cuny.edu/news/bmcc-ranks-first-in-number-of-students-who-studied-abroad-in-2024-25/",
+    "img_link": "https://www.bmcc.cuny.edu/wp-content/uploads/2026/11/study-11202026-300x212.jpg"
   },
   {
     "category": "LEHMAN",
-    "title": "Lehman’s First Majors, Minors, and Internship Fair Draws 600 students",
-    "date": "October 28, 2026",
-    "description": "Event connected courses of study to career possibilities",
-    "link": "https://www.lehman.cuny.edu/news/2026/Lehmans-First-Majors-Minors-and-Internship-Fair-Draws-600-students.php",
-    "img_link": "https://www.lehman.cuny.edu/media/Lehman-College-Website/Site-Assets/Images/News/2026/Majors-minors.jpeg"
-  },
-  {
-    "category": "HUNTER",
-    "title": "Hunter College Journalism Award Honors Investigative Reporter, Student",
-    "date": "October 28, 2026",
-    "description": "Wendi C. Thomas received the 2026 James Aronson Outstanding Journalist Award.",
-    "link": "https://www.hunter.cuny.edu/news/hunter-college-journalism-award-honors-investigative-reporter-student/?news-feed=spotlight&source=/news/",
-    "img_link": "https://s29068.pcdn.co/wp-content/uploads/wendi-c-thomas-andrew-balaban-news-768x432.jpg.webp"
+    "title": "In Age of AI, ‘Old Fashioned Physics’ Is Still Required, Says Daniel Kabat in New York Times",
+    "date": "12/03/2026",
+    "description": "Good science requires human comprehension",
+    "link": "https://www.lehman.cuny.edu/news/2026/In-Age-of-AI-Old-Fashioned-Physics-Is-Still-Required-Says-Daniel-Kabat-in-New-York-Times.php",
+    "img_link": "https://www.lehman.cuny.edu/media/Lehman-College-Website/Site-Assets/Images/News/2026/Dan-Kabat-960x639.jpg"
   },
   {
     "category": "LEHMAN",
-    "title": "How One Student is Building a Computer Science Community",
-    "date": "October 26, 2026",
-    "description": "Mahfoudh Senhoury recognized for research and campus initiative",
-    "link": "https://www.lehman.cuny.edu/news/2026/How-One-Student-is-Building-a-Computer-Science-Community-.php",
-    "img_link": "https://www.lehman.cuny.edu/media/Lehman-College-Website/Site-Assets/Images/News/2026/mahfoudh-400x400.jpeg"
-  },
-  {
-    "category": "LEHMAN",
-    "title": "Six Lehman Students Recognized by ALPFA",
-    "date": "October 21, 2026",
-    "description": "Association opens doors through scholarship programs",
-    "link": "https://www.lehman.cuny.edu/news/2026/Six-Lehman-Students-Recognized-by-ALPFA.php",
-    "img_link": "https://www.lehman.cuny.edu/media/Lehman-College-Website/Site-Assets/Images/News/2026/LA-HS-(1).png"
-  },
-  {
-    "category": "HUNTER",
-    "title": "Hunter Honors Faculty and Staff for Teaching, Scholarship, and Service",
-    "date": "October 19, 2026",
-    "description": "Hunter College recognized 13 faculty and 10 staff members for outstanding achievements in teaching, scholarship, service, and community engagement.",
-    "link": "https://www.hunter.cuny.edu/news/hunter-honors-faculty-and-staff-excellence-for-teaching-scholarship-and-service/?news-feed=spotlight&source=/news/",
-    "img_link": "https://s29068.pcdn.co/wp-content/uploads/faculty-staff-awards-news-768x432.jpg.webp"
-  },
-  {
-    "category": "HUNTER",
-    "title": "Hunter Opens Doors of Community Wellness Hub in Midtown",
-    "date": "October 16, 2026",
-    "description": "A Hunter College initiative aims to bring mental health support, community connection, student training, and public-impact research under one roof.",
-    "link": "https://www.hunter.cuny.edu/news/hunter-opens-doors-of-community-wellness-hub-in-midtown/?news-feed=spotlight&source=/news/",
-    "img_link": "https://s29068.pcdn.co/wp-content/uploads/aboubakar-diaby-news-768x432.jpg.webp"
-  },
-  {
-    "category": "HUNTER",
-    "title": "Hunter College Historian Manu Bhagavan Receives Thought Leadership Award",
-    "date": "October 16, 2026",
-    "description": "A Hunter College historian has received an award for visionary public scholarship from an international human rights group.",
-    "link": "https://www.hunter.cuny.edu/news/hunter-college-historian-manu-bhagavan-receives-thought-leadership-award/?news-feed=spotlight&source=/news/",
-    "img_link": "https://s29068.pcdn.co/wp-content/uploads/manu-bhagavan-news-768x432.jpg.webp"
+    "title": "Bronx Institute Families Celebrate at New York Botanical Garden’s Holiday Train Show",
+    "date": "12/03/2026",
+    "description": "More than 700 attendees at exclusive GEAR UP event",
+    "link": "https://www.lehman.cuny.edu/news/2026/Bronx-Institute-Families-Celebrate-at-New-York-Botanical-Gardens-Holiday-Train-Show.php",
+    "img_link": "https://www.lehman.cuny.edu/media/Lehman-College-Website/Site-Assets/Images/News/2026/GEARUP-nybg.jpeg"
   },
   {
     "category": "BMCC",
-    "title": "BMCC Early Childhood Center Awarded $1.9 Million to Support Student Parents",
-    "date": "October 7, 2026",
-    "description": "CCAMPIS program supports low-income student parents by providing access to campus-based child care services",
-    "link": "https://www.bmcc.cuny.edu/news/bmcc-early-childhood-center-awarded-1-9-million-to-support-student-parents/",
-    "img_link": "https://bmccprodstroac.blob.core.windows.net/uploads/2023/03/scott.jpg"
+    "title": "Women Leaders Discuss STEM Careers, Food Justice and Sustainability at BMCC event",
+    "date": "11/19/2026",
+    "description": "Panelists shared insight from their personal and professional journeys, highlighting the interdisciplinary nature of STEM careers.",
+    "link": "https://www.bmcc.cuny.edu/news/women-leaders-discuss-stem-careers-food-justice-and-sustainability-at-bmcc-event/",
+    "img_link": "https://www.bmcc.cuny.edu/wp-content/uploads/2026/11/THUMB-2026_11_12_WomenInSTEM-5-1.jpg"
   },
   {
-    "category": "HUNTER",
-    "title": "Hunter Nursing Faculty Member Receives Prestigious Health Equity Award",
-    "date": "October 7, 2026",
-    "description": "A faculty member of the Hunter-Bellevue School of Nursing has been recognized with one of the nation’s most competitive health-equity research awards.",
-    "link": "https://www.hunter.cuny.edu/news/hunter-nursing-faculty-member-receives-prestigious-health-equity-award/?news-feed=spotlight&source=/news/",
-    "img_link": "https://s29068.pcdn.co/wp-content/uploads/helena-addison-news-768x432.jpg.webp"
-  },
-  {
-    "category": "HUNTER",
-    "title": "Hunter Researchers Win $3.9 Million Federal Grant to Advance HIV Prevention",
-    "date": "October 29, 2026",
-    "description": "Hunter College researchers Demetria Cain and Tyrel Starks have received a five-year, $3.93 million federal grant.",
-    "link": "https://www.hunter.cuny.edu/news/hunter-researchers-win-3-9-million-federal-grant-to-advance-hiv-prevention/?news-feed=spotlight&source=/news/",
-    "img_link": "https://s29068.pcdn.co/wp-content/uploads/researchers-demetria-cain-and-tyrel-starks-news-768x432.jpg.webp"
-  },
-  {
-    "category": "HUNTER",
-    "title": "Hunter Partners With Nonprofit Rethink Food To Fight Student Hunger",
-    "date": "October 29, 2026",
-    "description": "Beginning this month, Rethink Food will deliver sandwiches each week to stock the Food Policy Center’s three refrigerated Pantry Link locker machines.",
-    "link": "https://www.hunter.cuny.edu/news/hunter-partners-with-nonprofit-rethink-food-to-fight-student-hunger/?news-feed=spotlight&source=/news/",
-    "img_link": "https://s29068.pcdn.co/wp-content/uploads/rethink-food-to-fight-student-hunger-news-768x432.jpg.webp"
-  },
-  {
-    "category": "SPH",
-    "title": "Study explores AI’s role in assessing nutrition articles",
-    "date": "Oct. 27, 2026",
-    "description": "Nutrition articles can offer useful health information, but their language and emotional tone may affect how readers receive the message. A new study by Assistant Professor Ann Gaba and other CUNY SPH colleagues explored whether ChatGPT could help researchers assess those features.\nPublished in JAMI...",
-    "link": "https://sph.cuny.edu/life-at-sph/news/2026/10/27/study-explores-ais-role-in-assessing-nutrition-articles/",
-    "img_link": "https://sph.cuny.edu/wp-content/uploads/2026/10/AdobeStock_1921334069-300x199.jpeg"
-  },
-  {
-    "category": "LEHMAN",
-    "title": "Alumna Porshe Maysonet Almost Became a Statistic in Her Own Research",
-    "date": "October 27, 2026",
-    "description": "Now she's determined to change the equation",
-    "link": "https://www.lehman.cuny.edu/news/2026/Alumna-Porshe-Maysonet-Almost-Became-a-Statistic-in-Her-Own-Research-.php",
-    "img_link": "https://www.lehman.cuny.edu/media/Lehman-College-Website/Site-Assets/Images/News/2026/Porshe.jpeg"
-  },
-  {
-    "category": "HUNTER",
-    "title": "Career Week Connects Hunter Students to Opportunity",
-    "date": "October 27, 2026",
-    "description": "Fall 2026 Career Week was one of Hunter College’s most successful career-readiness initiatives yet.",
-    "link": "https://www.hunter.cuny.edu/news/career-week-connects-hunter-students-to-opportunity/?news-feed=spotlight&source=/news/",
-    "img_link": "https://s29068.pcdn.co/wp-content/uploads/career-fair-news-768x432.jpg.webp"
-  },
-  {
-    "category": "LEHMAN",
-    "title": "LEHMAN COLLEGE RECEIVES $2.1 MILLION TO ADVANCE NURSING EDUCATION AND WORKFORCE DEVELOPMENT",
-    "date": "October 15, 2026",
-    "description": "Four-year federal grant expands support for nursing students",
-    "link": "https://www.lehman.cuny.edu/news/2026/-LEHMAN-COLLEGE-RECEIVES-21-MILLION-TO-ADVANCE-NURSING-EDUCATION-AND-WORKFORCE-DEVELOPMENT-.php",
-    "img_link": "https://www.lehman.cuny.edu/media/Undergraduate-Academic-Advisement/Pre-Nursing-Nursing-Academic-Advising/images/Nursing-Pre-Nursing-Header-Photo.png"
+    "category": "SOJ",
+    "title": "Newmark J-School Goes Tuition-Free for New Yorkers",
+    "date": "11/17/2026",
+    "description": "November 17, 2026, New York, NY — In a bold investment in the future of…",
+    "link": "https://www.journalism.cuny.edu/2026/11/newmark-j-school-goes-tuition-free-for-new-yorkers/",
+    "img_link": "https://www.journalism.cuny.edu/wp-content/uploads/2026/11/Bilingual23TimesSquare-730x548.jpg"
   }
 ]
