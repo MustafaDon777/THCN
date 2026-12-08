@@ -1637,4 +1637,4 @@ if __name__ == "__main__":
         ]
 
     }
-    asyncio.run(run_college_scraper(target_urls,True))
+    asyncio.run(run_college_scraper(target_urls,False))
