@@ -10,7 +10,7 @@ name: Scheduled News Update
 #
 on:
   schedule:
-    - cron: '0 9 4,11,18,25,31 * *'
+    - cron: '0 9 2,8,14,20,26,30 * *'
 
   # 🔘 Optional: Allow manual triggering from the GitHub UI
   workflow_dispatch:
