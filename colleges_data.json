@@ -243,7 +243,78 @@
             "description": "June 9, 2026"
         }
     ],
-    "gc": [],
+    "gc": [
+        {
+            "title": "Psychology Ph.D. Student Wins International Award for Neuroaesthetics Research",
+            "read_more_link": "https://www.gc.cuny.edu/news/psychology-phd-student-wins-international-award-neuroaesthetics-research",
+            "image_reference": "https://www.gc.cuny.edu/sites/default/files/styles/395x225/public/2026-12/Zoryana_Andrusyak_2560px_1440px.jpg?h=a92f03cd&itok=tupPCPXb",
+            "description": "Zoryana Andrusyak is recognized for innovative work exploring how people perceive beauty.",
+            "date": "December 14, 2026"
+        },
+        {
+            "title": "Tapestry Brings Neuroscience's Biggest Questions to Life",
+            "read_more_link": "https://www.gc.cuny.edu/news/tapestry-brings-neurosciences-biggest-questions-life",
+            "image_reference": "https://www.gc.cuny.edu/sites/default/files/styles/395x225/public/2026-12/Zoe_Ishee_Award_2560px_1440px.jpg?h=a92f03cd&itok=MtZ75Vh0",
+            "description": "Graduate Center Psychology student Zo\u00e9 Ishee received an international award for a mixed-media tapestry that explores the mystery of human agency and decision-making.",
+            "date": "December 9, 2026"
+        },
+        {
+            "title": "Two Graduate Center Music Scholars Receive Top Honors from National Society",
+            "read_more_link": "https://www.gc.cuny.edu/news/two-graduate-center-music-scholars-receive-top-honors-national-society",
+            "image_reference": "https://www.gc.cuny.edu/sites/default/files/styles/395x225/public/2026-12/Kofi_Agawu_Poundie_Burstein_2560px_1440px.jpg?h=a92f03cd&itok=oSLndG4E",
+            "description": "Distinguished Professor Kofi Agawu and Professor L. Poundie Burstein were recognized by the American Musicological Society for their contributions to music scholarship.",
+            "date": "December 9, 2026"
+        },
+        {
+            "title": "Honor Recognizes a Career Spent Examining America's Deepest Divides",
+            "read_more_link": "https://www.gc.cuny.edu/news/honor-recognizes-career-spent-examining-americas-deepest-divides",
+            "image_reference": "https://www.gc.cuny.edu/sites/default/files/styles/395x225/public/2023-02/Jeff_Maskovsky_2560px_1440px_v1.jpg?h=a92f03cd&itok=zckd_kCh",
+            "description": "Graduate Center Professor Jeff Maskovsky received the Society for the Anthropology of North America's highest award for scholarship on inequality, poverty, and political change.",
+            "date": "December 8, 2026"
+        },
+        {
+            "title": "Science Spotlight: Taking Home a Top Award for Research on How Babies Learn Language",
+            "read_more_link": "https://www.gc.cuny.edu/news/science-spotlight-taking-home-top-award-research-how-babies-learn-language",
+            "image_reference": "https://www.gc.cuny.edu/sites/default/files/styles/395x225/public/2026-12/Sabina_Sharifova_2560px_1440px.jpg?h=a92f03cd&itok=xabB-sZ-",
+            "description": "Ph.D. candidate Sabina Sharifova received the award for the highest-ranked student abstract at a prominent conference on language development.",
+            "date": "December 7, 2026"
+        },
+        {
+            "title": "Can Technology Help Students Overcome Mental Health Stigma?",
+            "read_more_link": "https://www.gc.cuny.edu/news/can-technology-help-students-overcome-mental-health-stigma",
+            "image_reference": "https://www.gc.cuny.edu/sites/default/files/styles/395x225/public/2026-12/750K_NIDILRR_Grant_Philip_Yanos_2560px_1440px.jpg?h=a92f03cd&itok=QJRqk3xe",
+            "description": "Backed by a $750,000 grant, Professors Philip Yanos and Wei Wang are developing online tools to help students with serious mental health conditions thrive in college settings.",
+            "date": "December 4, 2026"
+        },
+        {
+            "title": "Stars Align for Ph.D. Candidate Who Lands Faculty Role at Pomona",
+            "read_more_link": "https://www.gc.cuny.edu/news/stars-align-phd-candidate-who-lands-faculty-role-pomona",
+            "image_reference": "https://www.gc.cuny.edu/sites/default/files/styles/395x225/public/2026-12/Nic_Benacerraf_2560px_1440px.jpg?h=a92f03cd&itok=jt3LwmrQ",
+            "description": "For Nic Benacerraf, a rare tenure-track appointment at one of the nation's most prestigious liberal arts colleges brings together his creative and scholarly passions.",
+            "date": "December 3, 2026"
+        },
+        {
+            "title": "What the Protests in Europe Portend for Democracy",
+            "read_more_link": "https://www.gc.cuny.edu/news/what-protests-europe-portend-democracy",
+            "image_reference": "https://www.gc.cuny.edu/sites/default/files/styles/395x225/public/2026-11/Ida_Susser_2560px_1440px.jpg?h=a92f03cd&itok=O0ybt41Z",
+            "description": "Distinguished Professor Ida Susser shares insights from her new book on the roots and results of recurrent unrest in France on \u201cThe Thought Project\u201d podcast.",
+            "date": "December 3, 2026"
+        },
+        {
+            "title": "Books For Everyone on Your List This Season",
+            "read_more_link": "https://www.gc.cuny.edu/news/books-everyone-your-list-season",
+            "image_reference": "https://www.gc.cuny.edu/sites/default/files/styles/395x225/public/2026-11/2026_Holiday_Books_Liisticle_2560px_1440px.jpg?h=a92f03cd&itok=X88SvWcK",
+            "description": "Big ideas, surprising discoveries, and even a few laughs: These recent books by Graduate Center scholars explore the forces shaping our world and the stories that help us make sense of it.",
+            "date": "December 2, 2026"
+        },
+        {
+            "title": "Graduate Center Alumnus Earns Second Consecutive Grammy Nomination",
+            "read_more_link": "https://www.gc.cuny.edu/news/graduate-center-alumnus-earns-second-consecutive-grammy-nomination",
+            "image_reference": "https://www.gc.cuny.edu/sites/default/files/styles/395x225/public/2026-11/Han_Chen_Grammy_2026_2560px_1440px.jpg?h=a92f03cd&itok=mxvevjnx",
+            "description": "Pianist Han Chen received a second straight Grammy nomination in the Best Classical Instrumental Solo category.",
+            "date": "December 1, 2026"
+        }
+    ],
     "ct": [
         {
             "title": "",
@@ -618,6 +689,20 @@
     ],
     "sph": [
         {
+            "title": "How four states brought medication abortion to public college campuses",
+            "read_more_link": "https://sph.cuny.edu/life-at-sph/news/2026/12/09/medication-abortion-college-campuses/",
+            "image_reference": "https://sph.cuny.edu/wp-content/uploads/2026/12/AdobeStock_971390596_Editorial_Use_Only-300x200.jpeg",
+            "description": "College students often face high costs, long travel times, and missed classes or work when seeking abortion services. Yet, few college health centers in the U.S. offer medication abortion. In recent years, four states passed and implemented laws to address this gap.\nA new study by CUNY SPH researche...",
+            "date": "Dec. 9, 2026"
+        },
+        {
+            "title": "Researchers devise plan for culturally inclusive emergency communication",
+            "read_more_link": "https://sph.cuny.edu/life-at-sph/news/2026/12/09/culturally-inclusive-emergency-communication/",
+            "image_reference": "https://sph.cuny.edu/wp-content/uploads/2026/12/AdobeStock_495699198_Editorial_Use_Only-300x200.jpeg",
+            "description": "In a new commentary, authors including CUNY SPH Executive Director of State and Local Public Health Initiatives Danielle Greene propose a way to build emergency health messaging that reaches migrant communities. The approach is meant to close gaps exposed during COVID-19.\nDuring the pandemic, the au...",
+            "date": "Dec. 9, 2026"
+        },
+        {
             "title": "Meet the 2026 CUNY SPH Alumni Excellence Awardees",
             "read_more_link": "https://sph.cuny.edu/life-at-sph/news/2026/12/02/2026-alumni-excellence-awardees/",
             "image_reference": "https://sph.cuny.edu/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-11.57.22-AM-300x300.jpeg",
@@ -812,20 +897,6 @@
             "image_reference": "https://sph.cuny.edu/wp-content/uploads/2025/07/GettyImages-1159899-300x190.jpg",
             "description": "A study by researchers from CUNY SPH and the New York City Department of Health and Mental Hygiene (NYC DOH) provides the first qualitative evaluation of the Groceries to Go program.\nRelaunched in 2023, the initiative provides monthly digital grocery credits to members of NYC Health + Hospitals\u2019 N...",
             "date": "Sep. 16, 2026"
-        },
-        {
-            "title": "Global sexual and reproductive health and rights under threat, warn CUNY SPH experts and collaborators",
-            "read_more_link": "https://sph.cuny.edu/life-at-sph/news/2026/09/15/global-sexual-reproductive-health-rights-under-threat/",
-            "image_reference": "https://sph.cuny.edu/wp-content/uploads/2026/09/Protest-mural-in-Kolkata-300x213.jpg",
-            "description": "Proposed UN reforms risk undermining decades of progress to protect maternal health and prevent gender-based violence\nNew York, NY | September 15, 2026: As world leaders gather at the 81st Session of the UN General Assembly (UNGA 81) this month, experts in a special collection of articles published ...",
-            "date": "Sep. 15, 2026"
-        },
-        {
-            "title": "Assistant Professor Philip Kreniske awarded over $3.5 million for HIV prevention and mental health care project",
-            "read_more_link": "https://sph.cuny.edu/life-at-sph/news/2026/09/09/kreniske-strive-r01-grant/",
-            "image_reference": "https://sph.cuny.edu/wp-content/uploads/2026/09/gettyimages-2190416104-170667a-300x200.jpg",
-            "description": "The National Institute of Mental Health has awarded Assistant Professor Phil Kreniske a $3,598,164 R01 grant to lead a project to develop and evaluate brief video interventions designed to reduce HIV stigma and improve engagement in HIV prevention, care, and mental health treatment among young sexua...",
-            "date": "Sep. 9, 2026"
         }
     ],
     "hostos": [
@@ -1184,6 +1255,34 @@
     ],
     "lagrdia": [
         {
+            "title": "LaGuardia Community College Celebrates Community Partnerships, Unveils 2027 Archives Calendar",
+            "read_more_link": "https://www.laguardia.edu/news/laguardia-community-college-celebrates-community-partnerships-unveils-2027-archives-calendar/",
+            "image_reference": "",
+            "description": "LaGuardia Community College Celebrates Community Partnerships, Unveils 2027 Archives Calendar LONG ISLAND CITY, NY (December 11, 2026) \u2014 LaGuardia Community College/CUNY welcomed elected officials, community leaders, and nonprofit and business partners to its annual community reception in the gallery of",
+            "date": "December 11, 2026"
+        },
+        {
+            "title": "Mother and Daughter Pursue Their Degrees Together at LaGuardia Community College",
+            "read_more_link": "https://www.laguardia.edu/news/mother-and-daughter-pursue-their-degrees-together-at-laguardia-community-college/",
+            "image_reference": "",
+            "description": "Mother and Daughter Pursue Their Degrees Together at LaGuardia Community College Raquel Ojeda and Taleisha Williams are building a future in fashion and business LONG ISLAND CITY, NY (December 10, 2026) \u2014 When Raquel Ojeda, 57, decided to return to",
+            "date": "December 10, 2026"
+        },
+        {
+            "title": "Behind the Beard: Bobby Lowmark Marks 25 Years as LaGuardia\u2019s Santa",
+            "read_more_link": "https://www.laguardia.edu/news/behind-the-beard-bobby-lowmark-marks-25-years-as-laguardias-santa/",
+            "image_reference": "",
+            "description": "Behind the Beard: Bobby Lowmark Marks 25 Years as LaGuardia\u2019s Santa LONG ISLAND CITY, NY (December 10, 2026) \u2014 Every holiday season, a familiar figure in a red suit helps spread cheer at LaGuardia Community College/CUNY. For 25 years, that",
+            "date": "December 10, 2026"
+        },
+        {
+            "title": "LaGuardia Community College Offers Tuition-Free Degrees Through Expanded CUNY Reconnect Program",
+            "read_more_link": "https://www.laguardia.edu/news/laguardia-community-college-offers-tuition-free-degrees-through-expanded-cuny-reconnect-program/",
+            "image_reference": "",
+            "description": "LaGuardia Community College Offers Tuition-Free Degrees Through Expanded CUNY Reconnect Program Applications Open for Spring 2027 Semester, Classes Begin March 3 LONG ISLAND CITY, NY (December 10, 2026) \u2014 New Yorkers ages 25 to 55 may be eligible to earn",
+            "date": "December 10, 2026"
+        },
+        {
             "title": "NEPYORK",
             "read_more_link": "https://nepyork.com/2026/12/05/nepali-student-records-in-u-s-fall-for-second-consecutive-month-ending-year-at-33447/",
             "image_reference": "",
@@ -1363,34 +1462,6 @@
             "read_more_link": "https://insight.tveyes.com/public/trial/d1d5055e-6e18-418f-b61d-37456e1e11a1/d364a0ff-2dc7-4cfa-865b-595f0ad02dad",
             "image_reference": "",
             "description": "LaGuardia will provide workforce training and support for horse-drawn carriage workers affected by the industry closure.",
-            "date": "November 17, 2026"
-        },
-        {
-            "title": "NEW YORK POST",
-            "read_more_link": "https://nypost.com/2026/11/17/us-news/mamdani-floats-electric-vehicles-to-replace-central-park-horse-carriages/",
-            "image_reference": "",
-            "description": "Educational assistance for horse-drawn carriage workers will be provided by LaGuardia, where workers will be able to choose from over 60 programs.",
-            "date": "November 17, 2026"
-        },
-        {
-            "title": "PIX11 NEWS",
-            "read_more_link": "https://pix11.com/news/local-news/six-cuny-community-colleges-named-to-times-americas-best-list/amp/",
-            "image_reference": "",
-            "description": "TIME magazine recognized LaGuardia on its list of the 250 best community colleges across the United States.",
-            "date": "November 17, 2026"
-        },
-        {
-            "title": "FOX5NY",
-            "read_more_link": "https://www.youtube.com/watch?v=g1pL36NoIJQ",
-            "image_reference": "",
-            "description": "LaGuardia will provide workforce training to support workers affected by the industry\u2019s closure.",
-            "date": "November 17, 2026"
-        },
-        {
-            "title": "CBS NEW YORK",
-            "read_more_link": "https://www.cbsnews.com/newyork/news/horse-carriage-ban-transition-plan-zohran-mamdani-nyc/",
-            "image_reference": "",
-            "description": "Carriage drivers and stable hands will have access to job training, tuition assistance and career services through LaGuardia.",
             "date": "November 17, 2026"
         }
     ],
@@ -2118,6 +2189,34 @@
     ],
     "lehman": [
         {
+            "title": "With 2026 Winter Concert, Diana Battipaglia Marks 40 Years of Music at Lehman",
+            "date": "December 10, 2026",
+            "read_more_link": "https://www.lehman.cuny.edu/news/2026/With-2026-Winter-Concert-Diana-Battipaglia-Marks-40-Years-of-Music-at-Lehman.php",
+            "image_reference": "https://www.lehman.cuny.edu/media/Lehman-College-Website/Site-Assets/Images/News/2026/Lehman-Choir-26.jpeg",
+            "description": "She may be retiring but she\u2019s not retreating"
+        },
+        {
+            "title": "School of Business Spotlight: Jeffrey Gomez '26",
+            "date": "December 9, 2026",
+            "read_more_link": "https://www.lehman.cuny.edu/news/2026/School-of-Business-Spotlight-Jeffrey-Gomez-26.php",
+            "image_reference": "https://www.lehman.cuny.edu/media/Lehman-College-Website/Site-Assets/Images/News/2026/Gomez.jpg",
+            "description": "\u201cThe School of Business taught me to be hungry, go after opportunities, and look for resources wherever I am.\u201d"
+        },
+        {
+            "title": "Lehman Weekly December 8-14: Holiday Cheer",
+            "date": "December 9, 2026",
+            "read_more_link": "https://www.lehman.cuny.edu/news/2026/Lehman-Weekly-December-8-14-Holiday-Cheer.php",
+            "image_reference": "https://www.lehman.cuny.edu/media/Lehman-College-Website/Site-Assets/Images/News/2026/pow.png",
+            "description": "Holiday Cheer"
+        },
+        {
+            "title": "Lehman Students Showcase Wares at Second Annual Holiday Market",
+            "date": "December 9, 2026",
+            "read_more_link": "https://www.lehman.cuny.edu/news/2026/Lehman-Students-Showcase-Wares-at-Second-Annual-Holiday-Market-.php",
+            "image_reference": "https://www.lehman.cuny.edu/media/Lehman-College-Website/Site-Assets/Images/News/2026/2026-Holiday-Market.jpeg",
+            "description": "Pop-up featured more than 30 student-owned businesses"
+        },
+        {
             "title": "Eight Lehman Programs Earn High Marks for ROI",
             "date": "December 8, 2026",
             "read_more_link": "https://www.lehman.cuny.edu/news/2026/Eight-Lehman-Programs-Earn-High-Marks-for-ROI.php",
@@ -2444,6 +2543,66 @@
     ],
     "ccny": [
         {
+            "title": "CCNY\u2019s Spitzer School of Architecture knows where design goes next",
+            "read_more_link": "https://www.ccny.cuny.edu/news/ccnys-spitzer-school-architecture-knows-where-design-goes-next",
+            "image_reference": "https://www.ccny.cuny.edu/sites/default/files/styles/medium/public/2026-12/Spitzer%20Roof%20top%20Garden.png?itok=ScfcgeT-",
+            "description": "Where can design go next? Three faculty members and one alumnus of the Bernard and Anne Spitzer School of Architecture at The City College of New York have a potential answer. As recipients of the 2026 Independent Projects grants from the New York State Council on the Arts in conjunction with the Architectural League of New York, they are each awarded a $10,000 stipend for a self-generated year-long project in design practice and research that seeks to answer that very question. The CCNY grant recipients are: John Yurchyk, adjunct assistant professor and Paul Ruppert, adjunct lecturer and"
+        },
+        {
+            "title": "$1.5M federal grant to CCNY\u2019s School of Education funds work readiness program",
+            "read_more_link": "https://www.ccny.cuny.edu/news/15m-federal-grant-ccnys-school-education-funds-work-readiness-program",
+            "image_reference": "https://www.ccny.cuny.edu/sites/default/files/styles/medium/public/2026-12/Carter.jpg?itok=TQCHkU9T",
+            "description": "The Urban Scholars Program at The City College of New York\u2019s School of Education has received a five-year, $1.5 million grant from the U.S. Department of Labor for CCNY's College and Career Talent Search Pipeline (CCTSP) project. Concentrated in the Upper Manhattan neighborhoods of Morningside Heights, Hamilton Heights, Harlem, East Harlem, Washington Heights, and Inwood, CCTSP will receive $300,000 for each of the next five years to prepare students for the 21st century job market. Citing the lack of opportunities in these neighborhoods, CCTSP will address endemic problems that exist in these"
+        },
+        {
+            "title": "CCNY features in The Princeton Review's 2027 Guide to Green Colleges",
+            "read_more_link": "https://www.ccny.cuny.edu/news/ccny-features-princeton-reviews-2027-guide-green-colleges",
+            "image_reference": "https://www.ccny.cuny.edu/sites/default/files/styles/medium/public/2026-11/Princeton%20Review%20Green%20Campus_2027.jpeg?itok=dojXu646",
+            "description": "The Princeton Review\u00ae, known for its education services and resources for college-bound students, has named The City College of New York to its online resource, The Princeton Review Guide to Green Colleges: 2027 Edition. The Guide features profiles of 375 colleges that the company recommends for their commitment to sustainability and fostering a campus culture of environmental responsibility. It is accessible for free atwww.princetonreview.com/green-guide. The Princeton Review chose the colleges for the 2027 Guide based on a survey the company conducted in 2025\u20132026 of administrators at"
+        },
+        {
+            "title": "CCNY\u2019s SVP Dee Dee Mozeleski is a Power Women of Manhattan honoree",
+            "read_more_link": "https://www.ccny.cuny.edu/news/ccnys-svp-dee-dee-mozeleski-power-women-manhattan-honoree",
+            "image_reference": "https://www.ccny.cuny.edu/sites/default/files/styles/medium/public/2026-11/Dee%20Dee%20Mozeleski-04_RGB.jpg?itok=vOD5haAw",
+            "description": "The City College of New York\u2019s Senior Vice President Dee Dee Mozeleski is an honoree at the Power Women of Manhattan Awards on Dec. 8. Organized by Schneps Media, the event celebrates women who are making a lasting impact by advancing their fields, strengthening connections, and leading meaningful change in their communities. In addition to her role as SVP of the Office of Institutional Advancement, Communications and External Relations (OIACER), she is the executive director of the Foundation for City College, senior advisor to the president of City College, and director of the CCNY New York"
+        },
+        {
+            "title": "$11M gift creates postdoctoral fellowship at CCNY\u2019s Moynihan Center pairing rigorous scholarship with open dialogue",
+            "read_more_link": "https://www.ccny.cuny.edu/news/11m-gift-creates-postdoctoral-fellowship-ccnys-moynihan-center-pairing-rigorous-scholarship",
+            "image_reference": "https://www.ccny.cuny.edu/sites/default/files/styles/medium/public/2026-11/MSS_Avatar_WHT_300_1.png?itok=vo8KtGP3",
+            "description": "An $11 million gift by the Mike & Sofia Segal Foundation has established the Mike & Sofia Segal Fellowship at the Moynihan Center of the Colin Powell School for Civic and Global Leadership at The City College of New York. The fellowship will form early-career scholars of politics and public affairs who pair rigorous, independent scholarship with an appetite to engage people who think differently from themselves. This new postdoctoral fellowship program is designed to transform the culture of the American academy and to advance the careers of promising scholars who are focused on rigorous"
+        },
+        {
+            "title": "CCNY biology senior Marina Milea earns 2027 Rhodes Scholarship",
+            "read_more_link": "https://www.ccny.cuny.edu/news/ccny-biology-senior-marina-milea-earns-2027-rhodes-scholarship",
+            "image_reference": "https://www.ccny.cuny.edu/sites/default/files/styles/medium/public/2026-11/Rhodes%20Scholar_Marina%20Milea%20cropped.png?itok=2_F_BTQH",
+            "description": "Marina Milea, a senior in The City College of New York's Division of Science majoring in biology, is the recipient of a 2027 Rhodes Scholarship, one of the most prestigious academic honors available to U.S. college graduates. She is one of 32 Americans headed to the University of Oxford in England next fall to begin fully funded postgraduate studies as Rhodes Scholars. This year\u2019s class, announced by Ramona L. Doyle, American Secretary of the Rhodes Trust, was selected by 16 independent U.S. selection committees, which met simultaneously across the country last weekend to interview 238"
+        },
+        {
+            "title": "$3.5M U.S. DoE grant to boost AI education at CCNY",
+            "read_more_link": "https://www.ccny.cuny.edu/news/35m-us-doe-grant-boost-ai-education-ccny-0",
+            "image_reference": "https://www.ccny.cuny.edu/sites/default/files/styles/medium/public/2026-11/ai4CCNY%20Project.jpg?itok=HvN0vkMB",
+            "description": "The City College of New York is the recipient of a $3.5 million grant from the U.S. Department of Education for a five-year program to advance AI education and workforce preparedness for students entering an AI-infused economy, and for faculty in their teaching and research activities. Dubbed \u2018ai4CCNY,\u2019 the program will support the integration of AI literacy skills and concepts into teaching and learning practices in both STEM and non-STEM divisions of CCNY, including science, humanities and arts, engineering, social sciences, education, architecture, and interdisciplinary studies. \u201cWe believe"
+        },
+        {
+            "title": "Dominicans drive Yonkers\u2019s economic renaissance, CUNY DSI study finds",
+            "read_more_link": "https://www.ccny.cuny.edu/news/dominicans-drive-yonkerss-economic-renaissance-cuny-dsi-study-finds",
+            "image_reference": "https://www.ccny.cuny.edu/sites/default/files/styles/medium/public/2026-11/Domincans%20in%20Yonkers%20cover.jpg?itok=Yb2v8J3t",
+            "description": "Dominicans and their children play a pivotal role in the economic renaissance of Yonkers, N.Y., a new study by researchers at the CUNY Dominican Studies Institute (CUNY DSI) at The City College of New York finds. The first comprehensive demographic and socioeconomic analysis of Dominicans in New York state\u2019s third-largest city, the study documents remarkable gains in income, education, and homeownership, revealing the critical role of immigrants and their children in urban economic revitalization. The report, Dominicans in Yonkers: A Demographic and Socioeconomic Profile, 2026, was authored by"
+        },
+        {
+            "title": "Grove School researcher Yiqiao Li wins Pitchfest grant to advance AI-native transportation infrastructure",
+            "read_more_link": "https://www.ccny.cuny.edu/news/grove-school-researcher-yiqiao-li-wins-pitchfest-grant-advance-ai-native-transportation",
+            "image_reference": "https://www.ccny.cuny.edu/sites/default/files/styles/medium/public/2026-11/Yiqiao%20Li_Pitchfest%20Award_cropped.jpg?itok=D5dcx271",
+            "description": "Yiqiao Li, assistant professor of civil engineering in The City College of New York\u2019s Grove School of Engineering, is the recipient of a $40,000 research award from the 2026 Pitchfest: New York City for her project \u201cCurbVision NYC: An Operational Measurement and Evaluation System for Curbside Freight Management and Investment.\u201d Supported through Pilot City, an initiative of Renaissance Philanthropy, Pitchfest connects government agencies with university researchers to develop innovative, practical solutions to pressing urban challenges. Li will lead the six-month research project in"
+        },
+        {
+            "title": "CCNY appoints Naomi Nwosu-Stewart Vice President of Enrollment Management",
+            "read_more_link": "https://www.ccny.cuny.edu/news/ccny-appoints-dr-naomi-nwosu-stewart-vice-president-enrollment-management",
+            "image_reference": "https://www.ccny.cuny.edu/sites/default/files/styles/medium/public/2026-11/CCNY_Naomi_Nwosu-Stewart_2026_4.jpg?itok=jn2Ofuip",
+            "description": "Naomi Nwosu-Stewart is The City College of New York\u2019s new vice president of Enrollment Management in the Division of Enrollment Management. She previously served as the assistant vice president in the Division. \u201cI am honored and grateful for the opportunity to serve as the vice president for Enrollment Management. I look forward to leading with vision and purpose, building upon our successes, expanding early outreach and engagement with New York City public high school students, and advancing sustainable enrollment growth and retention,\u201d said Nwosu-Stewart. Nwosu-Stewart\u2019s career spans more"
+        },
+        {
             "title": "CCNY\u2019s UNESCO World Philosophy Day explores the social norms of animal behavior with Prof. Kristin Andrews",
             "read_more_link": "https://www.ccny.cuny.edu/news/ccnys-unesco-world-philosophy-day-explores-social-norms-animal-behavior-prof-kristin-andrews",
             "image_reference": "https://www.ccny.cuny.edu/sites/default/files/styles/medium/public/2026-11/kristin-andrews-480x5901777320260267063288-1.jpg?itok=pwnGSVS-",
@@ -2562,66 +2721,6 @@
             "read_more_link": "https://www.ccny.cuny.edu/news/foundation-city-college-counsel-shveta-kakar-earns-crains-notable-law-recognition",
             "image_reference": "https://www.ccny.cuny.edu/sites/default/files/styles/medium/public/2026-02/Shveta%20Kakar_2.JPG?itok=xX3bSm1S",
             "description": "Shveta Kakar, a highly experienced practitioner of nonprofit law and counsel to the Foundation for City College, Inc., is a 2026 Crain\u2019s New York Business Notable Women in Law honoree. The recognition is for her influence in New York\u2019s business community. Since 2017, Crain\u2019s Notables has recognized over 5,000 outstanding leaders across industries. Honorees are selected through a peer nomination and editorial review process. Kakar and Crain\u2019s other 2026 honorees will be highlighted in a special editorial report online at CrainsNewYork.com on Feb. 23, and in the print issue of Crain\u2019s New York"
-        },
-        {
-            "title": "Economic mobility visionary Kilsys Payamps-Roure presents CCNY\u2019s Rudin Lecture, March 2",
-            "read_more_link": "https://www.ccny.cuny.edu/news/economic-mobility-visionary-kilsys-payamps-roure-presents-ccnys-rudin-lecture-march-2",
-            "image_reference": "https://www.ccny.cuny.edu/sites/default/files/styles/medium/public/2026-02/Rudin%20Lecture_2026.jpg?itok=GeW7CCEc",
-            "description": "Kilsys Payamps-Roure, the founding Executive Director of Braven New York and a visionary leader in economic mobility and education, is the 2026 Samuel Rudin Distinguished Visiting Scholar at The City College of New York. Her lecture, \u201cOpportunity by Design: How CCNY and Braven Strengthen the College-to-Career Pipeline,\" takes the form of a conversation with CCNY President Vincent G. Boudreau. It starts at 4:30 p.m. on March 2 in the College\u2019s Shepard Hall Room 350. The lecture is free and open to the public. Click here to RSVP. Payamps-Roure is hailed for her innovative approach and commitment"
-        },
-        {
-            "title": "Grove School\u2019s Jeffrey Morris & alumnus Israel Wachs \u201973, elected to National Academy of Engineering",
-            "read_more_link": "https://www.ccny.cuny.edu/news/grove-schools-jeffrey-morris-alumnus-israel-wachs-73-elected-national-academy-engineering",
-            "image_reference": "https://www.ccny.cuny.edu/sites/default/files/styles/medium/public/2026-02/Jeff%20Morris_Israel%20Wachs_2026%20NAE%20members%20.jpg?itok=9YewU8qM",
-            "description": "Jeffrey F. Morris, director of the Benjamin Levich Institute for Physico-Chemical Hydrodynamics in The City College of New York\u2019s Grove School of Engineering, has been elected to the National Academy of Engineering (NAE). The recognition is for his research on the fundamentals of concentrated suspension and hydrate slurry flows and for implementing applications in many industries. The Academy has also welcomed Israel E. Wachs, the noted CCNY alumnus from the Grove School\u2019s Class of 1973, as a member. The G. Whitney Snyder Distinguished Professor of Chemical and Biomolecular Engineering at"
-        },
-        {
-            "title": "CCNY President Vince Boudreau wins CASE CEO Leadership Award",
-            "read_more_link": "https://www.ccny.cuny.edu/news/ccny-president-vince-boudreau-wins-case-ceo-leadership-award",
-            "image_reference": "https://www.ccny.cuny.edu/sites/default/files/styles/medium/public/2026-02/Vince_Boudreau_CASE%20Award_2026.jpg?itok=mrxV2Hpm",
-            "description": "The City College of New York President Vincent G. Boudreau has been honored with the Chief Executive Leadership Award from the Council for Advancement and Support of Education (CASE)\u2019s District II, which encompasses the mid-Atlantic region and is the Council\u2019s largest division. The Chief Executive Leadership Award celebrates CASE member institutional chief executive officers, college and university system heads, and trustees for outstanding efforts in promoting the value of education and supporting advancement at their campuses. Recipients, through their ability to create a vision and inspire"
-        },
-        {
-            "title": "CCNY hosts Google-funded NY CryptoDay on Feb. 20",
-            "read_more_link": "https://www.ccny.cuny.edu/news/ccny-hosts-google-funded-ny-cryptoday-feb-20",
-            "image_reference": "https://www.ccny.cuny.edu/sites/default/files/styles/medium/public/2026-02/NY_Crypto%20Day%20at%20CCNY_2026.jpg?itok=nhhMivgm",
-            "description": "The City College of New York welcomes top cryptography researchers to its campus on Friday, Feb. 20 for \u201c NY CryptoDay.\u201d Sponsored by Google, the program is aimed at promoting research in cryptography in the New York area. Presentations, in CCNY\u2019s ASRC Auditorium at 85 St. Nicholas Terrace, in Manhattan, include a talk, 11 \u201311:50 a.m., by doctoral degree candidate Tugce Ozdemir of Distinguished Professor Rosario Gennaro\u2019s Center for Algorithms and Interactive Scientific Software ( CAISS) research group. It is entitled \u201cTowards Verifiable AI with Lightweight Cryptographic Proofs of Inference.\u201d"
-        },
-        {
-            "title": "\u201cThe Elephant in the Room\u201d is the Spring 2026 Sciame Lecture Series at CCNY\u2019s Spitzer School of Architecture",
-            "read_more_link": "https://www.ccny.cuny.edu/news/elephant-room-spring-2026-sciame-lecture-series-ccnys-spitzer-school-architecture",
-            "image_reference": "https://www.ccny.cuny.edu/sites/default/files/styles/medium/public/2026-02/SPRING26_SciameLecture_website_01.png?itok=L3Vs1Gvm",
-            "description": "SUNY Buffalo Professor Joyce Hwang presents the opening lecture of the Spring 2026 Sciame Lecture Series at The City College of New York\u2019s Bernard and Anne Spitzer School of Architecture. \u201cThe Elephant in the Room: Locating Animal Lives in Buildings, Cities and Landscapes\u201d is the theme of the Series. Hwang\u2019s lecture, \u201c In consideration of Neighbors,\u201d is Thursday, Feb. 19. All lectures are in-person, free, on Thursdays at 5:30 pm at the Spitzer School of Architecture (Sciame Auditorium) unless otherwise noted. This year\u2019s Series takes its title from the expression \u201cthe elephant in the room,\u201d"
-        },
-        {
-            "title": "Gerstner Philanthropies\u2019 CCNY funding nears $1 million",
-            "read_more_link": "https://www.ccny.cuny.edu/news/gerstner-philanthropies-ccny-funding-nears-1-million",
-            "image_reference": "https://www.ccny.cuny.edu/sites/default/files/styles/medium/public/2026-03/Gerstner%20Philanthropies%20_0.jpg?itok=TD-QLr1F",
-            "description": "For the fourth time in three years, Gerstner Philanthropies is supporting critical programs to address the needs of students from low-income households as they pursue an education at The City College of New York, one of the nation\u2019s top schools for social mobility outcomes. A new $35,000 grant will bolster Benny's Food Pantry at CCNY and its community dining programs. Launched in 2017, one of Benny's goals is to address food insecurity among those in need on The City College campus. But Benny's is also open to anyone in the City University of New York (CUNY) community, whether student, faculty"
-        },
-        {
-            "title": "CCNY School of Education panel offers insights into public service science careers",
-            "read_more_link": "https://www.ccny.cuny.edu/news/ccny-school-education-panel-offsets-insights-public-service-science-careers",
-            "image_reference": "https://www.ccny.cuny.edu/sites/default/files/styles/medium/public/2026-03/panelists.jpg?itok=_k4QZnCT",
-            "description": "Professionals from a variety of scientific and educational organizations shared their insights and experiences at the Spring 2026 Science Learning and Public Engagement (SLPE) Career Panel, coordinated by the Science Education and Public Engagement major in the School of Education at The City College of New York. The event brought together five panelists, each of whom gave a unique perspective on career opportunities for those interested in science education that includes, but can go beyond, teaching. They were introduced by two current students, Hudy Weiss and Kevin Dillon, who is also"
-        },
-        {
-            "title": "Dominicans among highest health insured in U.S., according to new CUNY DSI study",
-            "read_more_link": "https://www.ccny.cuny.edu/news/dominicans-among-highest-health-insured-us-according-new-cuny-dsi-study",
-            "image_reference": "https://www.ccny.cuny.edu/sites/default/files/styles/medium/public/2026-02/CUNY%20DSI_Health%20Insurance._Double.JPG?itok=efLmBKYm",
-            "description": "In a landmark nationwide study, the City College of New York-based CUNY Dominican Studies Institute reports that Dominicans have among the highest health insurance coverage rates among Hispanics/Latinos. This is largely due to their significant reliance on public health insurance and publicly supported plans. The report constitutes the first detailed national study focused specifically on the health insurance status of Dominicans in the United States. It was co-authored by: Ramona Hern\u00e1ndez, Director of CUNY DSI and professor of sociology in CCNY\u2019s Colin Powell for Civic and Global Leadership"
-        },
-        {
-            "title": "Six CCNY undergrads receive Gilman International scholarships",
-            "read_more_link": "https://www.ccny.cuny.edu/news/six-ccny-undergrads-receive-gilman-international-scholarships",
-            "image_reference": "https://www.ccny.cuny.edu/sites/default/files/styles/medium/public/2026-02/Gilman%20Scholars_2026.jpg?itok=0knLMgel",
-            "description": "Africa, Asia, Europe and the Middle East were the destinations for the latest cohort of Gilman Scholars at The City College of New York. Six outstanding undergraduates at CCNY were among the 29 recipients from CUNY of Benjamin A. Gilman International Scholarships that provide support for overseas travel and research. Administered by the U.S. Department of State, Gilman Scholarships enable students of limited financial means to study or intern abroad, gaining skills critical to national security and economic competitiveness. Following are CCNY\u2019s Gilman Scholars, their destinations and research"
-        },
-        {
-            "title": "CCNY opens Upper Manhattan Small Business Development Center to aid aspiring entrepreneurs",
-            "read_more_link": "https://www.ccny.cuny.edu/news/ccny-opens-upper-manhattan-small-business-development-center-aid-aspiring-entrepreneurs",
-            "image_reference": "https://www.ccny.cuny.edu/sites/default/files/styles/medium/public/2026-02/New%20York%20Small%20Business%20Development%20Centers.png?itok=WSWFXAU7",
-            "description": "The City College of New York has partnered with the New York Small Business Development Centers to open a regional center at CCNY to encourage entrepreneurship and the creation of small businesses by the members of the CCNY community, as well as entrepreneurs and small businesses throughout Upper Manhattan. This will be the fifth CUNY campus to host a regional center, joining Baruch College, York College, the College of Staten Island, and LaGuardia Community College. The center will be located in Shepard Hall and managed by the Office of Institutional Advancement, Communications, & External"
         }
     ],
     "bmcc": [
@@ -2837,6 +2936,13 @@
         }
     ],
     "csi": [
+        {
+            "title": "CSI Photography Instructor Shares Her Passion for Fresh Kills Park",
+            "date": "Dec 11, 2026",
+            "read_more_link": "https://csitoday.com/2026/12/csi-photography-instructor-shares-her-passion-for-fresh-kills-park/",
+            "image_reference": "https://csitoday.com/wp-content/uploads/2026/12/Fresh-Kills-Web-Cover-copy-627x376.jpg",
+            "description": "When most people hear the word \u201cFreshkills,\u201d they conjure up images of the old, smelly landfill on..."
+        },
         {
             "title": "Women\u2019s Basketball Set for 2026-27 Tip-Off",
             "date": "Nov 7, 2026",
